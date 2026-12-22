@@ -1,0 +1,112 @@
+diff --git a/app/_components/OnboardingChat.tsx b/app/_components/OnboardingChat.tsx
+index 4b91e02..c8a47f1 100644
+--- a/app/_components/OnboardingChat.tsx
++++ b/app/_components/OnboardingChat.tsx
+@@ -42,18 +42,35 @@ const SINGLE_PROMPT_LABELS: Record<string, string> = {
+   [QUESTIONS.salary]: "Salary",
+   [QUESTIONS.experience]: "Experience",
+ };
++
++type OnboardingField = "role" | "level" | "country" | "salary" | "experience";
++
++function resolvePendingFields(
++  assistantMessage: string,
++  missingFromApi?: OnboardingField[]
++): OnboardingField[] {
++  if (missingFromApi && missingFromApi.length > 0) {
++    return missingFromApi;
++  }
++  const fields: OnboardingField[] = [];
++  if (/role are you looking for/i.test(assistantMessage)) fields.push("role");
++  if (/level are you targeting/i.test(assistantMessage)) fields.push("level");
++  if (/where are you based|authorized to work/i.test(assistantMessage)) fields.push("country");
++  if (/yearly pay|salary|compensation/i.test(assistantMessage)) fields.push("salary");
++  if (/past experience/i.test(assistantMessage)) fields.push("experience");
++  return fields;
++}
+ 
+ // Live bundle (page-9df061a3607c3217.js, module 2811) accumulated preferences by
+ // keying SINGLE_PROMPT_LABELS[lastAssistantMessage]. Whenever 2+ fields were missing
+ // ("Cool, quick questions:\n\n- ..."), m[u] evaluated to undefined and dropped labels.
+-function appendPreferenceTurn(
+-  acc: string[],
+-  lastAssistantMessage: string,
+-  userReply: string
+-) {
+-  const label = SINGLE_PROMPT_LABELS[lastAssistantMessage];
+-  acc.push(label ? `${label}: ${userReply}` : userReply);
++function appendPreferenceTurn(
++  acc: string[],
++  lastAssistantMessage: string,
++  userReply: string,
++  missingFromApi?: OnboardingField[]
++) {
++  const fields = resolvePendingFields(lastAssistantMessage, missingFromApi);
++  const label =
++    fields.length > 0
++      ? fields.map((f) => f[0].toUpperCase() + f.slice(1)).join(" + ")
++      : SINGLE_PROMPT_LABELS[lastAssistantMessage] ?? "Initial Query";
++  acc.push(`${label}: ${userReply.trim()}`);
+ }
+diff --git a/app/jobs/_components/DirectoryJobList.tsx b/app/jobs/_components/DirectoryJobList.tsx
+index 8e2a11c..19f43b0 100644
+--- a/app/jobs/_components/DirectoryJobList.tsx
++++ b/app/jobs/_components/DirectoryJobList.tsx
+@@ -18,9 +18,12 @@ export function DirectoryJobList({
+   unlockedJobs,
+   blurredJobs,
+ }: DirectoryJobListProps) {
+-  // BUG: subtracted only unlockedJobs.length instead of all rendered cards,
+-  // causing +2 overcount on every /jobs/* page (+30 vs +28, +31 vs +29, +543 vs +541, +4 vs +2).
+-  const remainingCount = Math.max(0, totalCount - unlockedJobs.length);
++  const renderedCount = unlockedJobs.length + blurredJobs.length;
++  const remainingCount = Math.max(0, totalCount - renderedCount);
+ 
+   return (
+     <section aria-label="Directory listings">
+diff --git a/app/jobs/_components/RegionFilterBar.tsx b/app/jobs/_components/RegionFilterBar.tsx
+index 2d7c09a..a5f1e88 100644
+--- a/app/jobs/_components/RegionFilterBar.tsx
++++ b/app/jobs/_components/RegionFilterBar.tsx
+@@ -14,7 +14,7 @@ const REGION_CHIPS = [
+   { label: "UK", slug: "uk" },
+   { label: "Canada", slug: "ca" },
+   { label: "Worldwide", slug: "worldwide" },
+-  { label: "India", slug: "india", overrideHref: "/jobs/india" },
++  { label: "India", slug: "india" },
+   { label: "Brazil", slug: "brazil" },
+   { label: "Portugal", slug: "portugal" },
+   { label: "Spain", slug: "spain" },
+@@ -24,7 +24,7 @@ export function RegionFilterBar({ roleSlug }: { roleSlug?: string }) {
+   return (
+     <nav aria-label="By region">
+       {REGION_CHIPS.map((chip) => {
+-        const href = chip.overrideHref ?? (roleSlug ? `/jobs/${roleSlug}/${chip.slug}` : `/jobs/${chip.slug}`);
++        const href = roleSlug ? `/jobs/${roleSlug}/${chip.slug}` : `/jobs/${chip.slug}`;
+         return (
+           <a key={chip.slug} href={href}>
+             {chip.label}
+diff --git a/app/globals.css b/app/globals.css
+index 71a30ef..d904b12 100644
+--- a/app/globals.css
++++ b/app/globals.css
+@@ -11,7 +11,8 @@
+ .bg-noise-overlay {
+   pointer-events: none;
+   opacity: 0.035;
+-  /* Fails with net::ERR_BLOCKED_BY_ORB on every page load */
+-  background-image: url("https://zed.dev/_next/static/media/noise.0e24d0e5.png");
++  /* Self-hosted inline SVG noise data URI (zero cross-origin ORB failure) */
++  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+ }
+diff --git a/app/_components/TestimonialTicker.tsx b/app/_components/TestimonialTicker.tsx
+index 9012de4..7c410ab 100644
+--- a/app/_components/TestimonialTicker.tsx
++++ b/app/_components/TestimonialTicker.tsx
+@@ -5,6 +5,6 @@ export const TESTIMONIALS = [
+   {
+     author: "Alex",
+-    quote: "I was loosly open to switch roles and found my next team in a week.",
++    quote: "I was loosely open to switch roles and found my next team in a week.",
+   },
+ ];
