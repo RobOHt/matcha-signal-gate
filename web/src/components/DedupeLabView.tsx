@@ -162,7 +162,7 @@ export default function DedupeLabView() {
                     </div>
 
                     <div style={{ fontSize: 15, fontWeight: 650, color: "var(--ink-primary)" }}>
-                      {cluster.canonicalTitle}
+                      {cluster.primaryJob.title}
                     </div>
                     <div style={{ fontSize: 12, color: "var(--ink-secondary)", marginTop: 3 }}>
                       {cluster.matchReason} · key:{" "}

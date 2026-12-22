@@ -599,7 +599,7 @@ export default function AuditDiffView({ onInspectJob }: AuditDiffViewProps) {
                               {report.hygiene.cleanTitle}
                             </>
                           ) : (
-                            cluster.canonicalTitle
+                            report.hygiene.cleanTitle
                           )}
                         </h4>
                       </div>

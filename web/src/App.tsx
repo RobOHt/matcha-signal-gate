@@ -94,7 +94,7 @@ export default function App() {
             </div>
             <p className="brand-subtitle">
               Pre-index quality gate, cross-ATS deduplicator, and onboarding fix built from a live
-              audit of matcha.fm ({AUDIT_DATE})
+              audit of matcha.fm.
             </p>
           </div>
         </div>
