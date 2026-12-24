@@ -64,7 +64,7 @@ export default function Database() {
         <button type="button" className="primary" onClick={crawl} disabled={state === "loading"}>
           {state === "loading" ? "Starting Postgres…" : crawls.length ? "Crawl all six again" : "Crawl the six postings"}
         </button>
-        {crawls.length === 0 && state !== "loading" ? <span className="fine">Downloads about 5 MB the first time.</span> : null}
+        {crawls.length === 0 && state !== "loading" ? <span className="fine">Downloads about 5.5 MB the first time.</span> : null}
       </p>
       {state === "failed" ? (
         <p className="note held">Postgres did not start in this browser. The same migration is tested in the repository.</p>
