@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "jsx": "react-jsx",
@@ -15,8 +19,16 @@
     "skipLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@core/*": ["src/*"]
+      "@core/*": [
+        "src/*"
+      ]
     }
   },
-  "include": ["src", "test", "web/src", "web/vite.config.ts"]
+  "include": [
+    "src",
+    "test",
+    "eval",
+    "web/src",
+    "web/vite.config.ts"
+  ]
 }

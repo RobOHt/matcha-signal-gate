@@ -1,0 +1,694 @@
+[
+  {
+    "id": "d-dev-01",
+    "a": {
+      "company": "Larkhollow",
+      "title": "Product Marketing Manager",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$105k - $125k",
+      "body": "Larkhollow is the practice management system for physical therapists. More than 5,000 clinics use it to book visits, write notes and get paid. Our marketing team is nine people, remote across the US, and led by a former clinic owner.\n\nThe Product Marketing Manager owns how we explain new features. You will write positioning, brief the sales team before each launch, keep competitor notes up to date and interview customers to learn which words they use. You have launched B2B software before and can show us the messaging.\n\nBenefits include medical, dental and vision coverage, 16 weeks of parental leave, and a wellness stipend you can spend on, yes, physical therapy."
+    },
+    "b": {
+      "company": "Larkhollow",
+      "title": "Event Marketing Manager",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$105k - $125k",
+      "body": "Larkhollow is the practice management system for physical therapists. More than 5,000 clinics use it to book visits, write notes and get paid. Our marketing team is nine people, remote across the US, and led by a former clinic owner.\n\nThe Event Marketing Manager owns how we show up in person. You will plan our presence at 14 trade shows a year, manage booths, budgets and shipping, host clinic owner dinners, and track which conversations turn into pipeline. You have run a busy event calendar before and can show us the results.\n\nBenefits include medical, dental and vision coverage, 16 weeks of parental leave, and a wellness stipend you can spend on, yes, physical therapy."
+    },
+    "same_job": false,
+    "why": "Two different marketing jobs, product launches and trade shows, share the same company text."
+  },
+  {
+    "id": "d-dev-02",
+    "a": {
+      "company": "Vantrella",
+      "title": "Growth Marketing Manager",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$110k - $135k",
+      "body": "Vantrella helps veterinary clinics fill empty appointment slots. We are 45 people, profitable since last spring, and growing mostly by word of mouth. We now want a marketer who can make that growth predictable.\n\nYou will:\n- Run paid search and paid social with a monthly budget of $90k\n- Build the email program that turns trial clinics into paying ones\n- Report weekly on cost per activated clinic\n\nYou have three or more years in B2B growth marketing, you are comfortable in SQL or willing to learn, and you have opinions about attribution. We offer full health insurance and four weeks of paid time off."
+    },
+    "b": {
+      "company": "Vantrella",
+      "title": "Growth Marketing Manager",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$110k - $135k",
+      "body": "We are reopening this search after a short pause, and earlier applications are still on file.\n\nVantrella helps veterinary clinics fill empty appointment slots. We are 45 people, profitable since last spring, and growing mostly by word of mouth. We now want a marketer who can make that growth predictable.\n\nYou will:\n- Run paid search and paid social with a monthly budget of $120k\n- Build the email program that turns trial clinics into paying ones\n- Report weekly on cost per activated clinic\n\nYou have three or more years in B2B growth marketing, you are comfortable in SQL or willing to learn, and you have opinions about attribution. We offer full health insurance and four weeks of paid time off."
+    },
+    "same_job": true,
+    "why": "The second posting is a repost with a new opening line and a changed budget figure."
+  },
+  {
+    "id": "d-dev-03",
+    "a": {
+      "company": "Corvidale",
+      "title": "Senior Software Engineer",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$160k - $190k",
+      "body": "Corvidale is an accounting platform for property managers. We are 120 people, fully remote, and backed by patient investors.\n\nThis opening is on the Billing team. You will work on the invoicing engine, late-fee rules and the integration with our card processor. The main project for next year is support for split payments between several owners. Day to day that means Ruby, Postgres, a lot of careful migrations and close contact with our finance department.\n\nYou have six or more years of experience, ideally with money movement. We offer health, dental and vision insurance, a 401(k) match and a yearly company retreat."
+    },
+    "b": {
+      "company": "Corvidale",
+      "title": "Senior Software Engineer",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$160k - $190k",
+      "body": "Corvidale is an accounting platform for property managers. We are 120 people, fully remote, and backed by patient investors.\n\nThis opening is on the Inspections team. You will build the offline mode of our tablet app, which inspectors use to record photos and notes inside empty apartments. The main project for next year is a sync engine that survives basements with no signal. Day to day that means Kotlin, SQLite, image compression and regular ride-alongs with inspectors.\n\nYou have six or more years of experience, ideally with mobile devices. We offer health, dental and vision insurance, a 401(k) match and a yearly company retreat."
+    },
+    "same_job": false,
+    "why": "One seat is on the Billing team and the other builds the offline tablet app for inspectors."
+  },
+  {
+    "id": "d-dev-04",
+    "a": {
+      "company": "Ostrelle",
+      "title": "Ostrelle - Field Operations Manager, Remote US",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$90k - $110k",
+      "body": "Ostrelle rents medical scrubs and linens to small clinics and picks them up again when they are dirty. It is a simple promise with a lot of vans behind it.\n\nThe Operations Manager keeps those vans, two laundry partners and a six-person dispatch team in step. Your week will include route planning, partner scorecards, hiring drivers through local agencies and fixing whatever broke overnight. You will also build the first proper cost model for each city we serve.\n\nWe want someone who has run logistics or field operations at a growing company, who reaches for a spreadsheet before an opinion, and who can travel to Phoenix or Denver once a quarter."
+    },
+    "b": {
+      "company": "Ostrelle",
+      "title": "Operations Manager",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$90k - $110k",
+      "body": "Ostrelle rents medical scrubs and linens to small clinics and picks them up again when they are dirty. It is a simple promise with a lot of vans behind it.\n\nThe Operations Manager keeps those vans, two laundry partners and a six-person dispatch team in step. Your week will include route planning, partner scorecards, hiring drivers through local agencies and fixing whatever broke overnight. You will also build the first proper cost model for each city we serve.\n\nWe want someone who has run logistics or field operations at a growing company, who reaches for a spreadsheet before an opinion, and who can travel to Phoenix or Denver once a quarter."
+    },
+    "same_job": true,
+    "why": "One title adds the company name, the word 'Field' and a location, but the text is identical."
+  },
+  {
+    "id": "d-dev-05",
+    "a": {
+      "company": "Tallowbrook Inc.",
+      "title": "Content Marketing Manager",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$95k - $115k",
+      "body": "Small manufacturers buy steel, resin and packaging the same way they did in 1995: by phone, from whoever picks up. Tallowbrook is building the marketplace that changes that.\n\nYou will own our blog, newsletter and customer case studies, interview plant managers and work with two freelance writers. You will be judged on qualified sign-ups rather than page views.\n\nFour years in B2B content would be ideal."
+    },
+    "b": {
+      "company": "Tallowbrook",
+      "title": "Content Marketing Manager",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$95k - $115k",
+      "body": "Small manufacturers buy steel, resin and packaging the same way they did in 1995: by phone, from whoever picks up. Tallowbrook is building the marketplace that changes that.\n\nYou will own our blog, newsletter and customer case studies, interview plant managers and work with two freelance writers. You will be judged on qualified sign-ups rather than page views.\n\nFour years in B2B content would be ideal."
+    },
+    "same_job": true,
+    "why": "Tallowbrook Inc. and Tallowbrook are one company, and the posting is identical."
+  },
+  {
+    "id": "d-dev-06",
+    "a": {
+      "company": "Drumlinworks",
+      "title": "Sales Development Representative (m/w/d)",
+      "regions": [
+        "Germany"
+      ],
+      "salary": "€45k - €55k",
+      "body": "Drumlinworks liefert Planungssoftware für Garten- und Landschaftsbaubetriebe sowie Tiefbauunternehmen. Unsere Kunden verbringen ihre Tage auf matschigen Baustellen und schätzen deshalb kurze Telefonate und klare Antworten.\n\nAls Sales Development Representative bist du für viele von ihnen die erste Ansprechperson. Du recherchierst Unternehmen in Deutschland, Österreich und der Schweiz, rufst Inhaber und Bauleiter an oder schreibst ihnen und vereinbarst Demos für unsere drei Account Executives. Du hältst das CRM aktuell und gibst dem Marketing Rückmeldung, welche Botschaften funktionieren.\n\nDu sprichst Deutsch auf muttersprachlichem Niveau und gutes Englisch. Vertriebserfahrung hilft, aber Neugier und Ausdauer sind uns wichtiger. Wir bieten ein Fixgehalt plus Provision, 30 Urlaubstage und ein Weiterbildungsbudget."
+    },
+    "b": {
+      "company": "Drumlinworks",
+      "title": "Sales Development Representative",
+      "regions": [
+        "Germany"
+      ],
+      "salary": "€45k - €55k",
+      "body": "Drumlinworks supplies planning software to landscaping and civil engineering firms. Our customers spend their days on muddy sites, so they value short calls and straight answers.\n\nAs a Sales Development Representative you will be the first person many of them talk to. You will research companies in Germany, Austria and Switzerland, call and write to owners and site managers, and book demos for our three account executives. You will keep the CRM tidy and tell marketing which messages work.\n\nYou speak German at native level and good English. Sales experience helps, but curiosity and persistence matter more. We offer a fixed salary plus commission, 30 days of holiday and a budget for training."
+    },
+    "same_job": true,
+    "why": "The German and English texts describe the same opening sentence by sentence."
+  },
+  {
+    "id": "d-dev-07",
+    "a": {
+      "company": "Thistlewren",
+      "title": "Software Engineer II, Payments",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$135k - $160k",
+      "body": "Thistlewren handles tuition payments for 1,100 private schools. The Payments team moves roughly $3 billion a year and is made up of nine engineers, a designer and a product manager. We write Java and TypeScript and deploy several times a day.\n\nAs a Software Engineer II you will pick up well-defined projects, such as adding a new bank file format or improving refund screens, and take them from ticket to production. You will pair often, and a senior engineer will mentor you. We are looking for two to four years of professional experience and steady habits around testing.\n\nAll engineers join a light on-call rotation. Benefits include medical coverage, a 401(k) and generous leave."
+    },
+    "b": {
+      "company": "Thistlewren",
+      "title": "Staff Software Engineer, Payments",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$205k - $245k",
+      "body": "Thistlewren handles tuition payments for 1,100 private schools. The Payments team moves roughly $3 billion a year and is made up of nine engineers, a designer and a product manager. We write Java and TypeScript and deploy several times a day.\n\nAs a Staff Software Engineer you will set technical direction for the whole team and the two teams that depend on it. You will lead the move from nightly batches to real-time settlement, write the design documents others build from, and mentor senior engineers. We are looking for ten or more years of experience, including large migrations of financial systems.\n\nAll engineers join a light on-call rotation. Benefits include medical coverage, a 401(k) and generous leave."
+    },
+    "same_job": false,
+    "why": "A mid-level seat with mentoring and a Staff seat that sets direction are separate openings on one team."
+  },
+  {
+    "id": "d-dev-08",
+    "a": {
+      "company": "Pebblewick",
+      "title": "Customer Support Specialist",
+      "regions": [
+        "Portugal"
+      ],
+      "salary": null,
+      "body": "Pebblewick makes booking software for independent campsites and holiday parks. Our support team of six, soon seven, answers about 400 conversations a week over chat and email, and most of them come from park owners who are standing at a front desk with a guest waiting.\n\nWhat you'll do\n- Answer owner questions in Zendesk and keep first replies under 20 minutes\n- Reproduce bugs and write them up for engineering with screenshots\n- Update help articles whenever the same question shows up three times\n\nYou write clear, friendly English and have done at least one year of software support. The job is fully remote, with shifts between 8:00 and 18:00 Central European Time."
+    },
+    "b": {
+      "company": "Pebblewick",
+      "title": "Customer Support Specialist",
+      "regions": [
+        "Poland"
+      ],
+      "salary": null,
+      "body": "Pebblewick makes booking software for independent campsites and holiday parks. Our support team of six, soon seven, answers about 400 conversations a week over chat and email, and most of them come from park owners who are standing at a front desk with a guest waiting.\n\nWhat you'll do\n- Answer owner questions in Zendesk and keep first replies under 20 minutes\n- Reproduce bugs and write them up for engineering with screenshots\n- Update help articles whenever the same question shows up three times\n\nYou write clear, friendly English and have done at least one year of software support. The job is fully remote, with shifts between 8:00 and 18:00 Central European Time."
+    },
+    "same_job": true,
+    "why": "The text is word for word the same and only the country differs."
+  },
+  {
+    "id": "d-dev-09",
+    "a": {
+      "company": "Dunmorrow",
+      "title": "Senior Software Engineer (Backend), Scheduling",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$140k - CA$165k",
+      "body": "Dunmorrow schedules nurses and care workers for home-care agencies. The Scheduling team owns the planner that 8,000 coordinators keep open all day, and a mistake there means that someone's grandmother waits for help that does not arrive.\n\nIn this position you will own the planner's engine: the rules that match workers to visits, the travel-time estimates and the event stream other teams read. Our backend is C# on .NET with SQL Server, and we take correctness seriously.\n\nYou will work with one designer, one product manager and six engineers. We pair on hard problems, write short design notes and release every day. Five years of professional experience is the minimum. Remote within Canada, with optional desks in Winnipeg."
+    },
+    "b": {
+      "company": "Dunmorrow",
+      "title": "Senior Software Engineer (Frontend), Scheduling",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$140k - CA$165k",
+      "body": "Dunmorrow schedules nurses and care workers for home-care agencies. The Scheduling team owns the planner that 8,000 coordinators keep open all day, and a mistake there means that someone's grandmother waits for help that does not arrive.\n\nIn this position you will own the planner's interface: drag-and-drop shifts, conflict warnings and the printable week view. Our frontend is React with a shared component library, and we take keyboard access seriously.\n\nYou will work with one designer, one product manager and six engineers. We pair on hard problems, write short design notes and release every day. Five years of professional experience is the minimum. Remote within Canada, with optional desks in Winnipeg."
+    },
+    "same_job": false,
+    "why": "One engineer owns the planner's React interface and the other owns its .NET matching engine."
+  },
+  {
+    "id": "d-dev-10",
+    "a": {
+      "company": "Fennimoor",
+      "title": "Principal Product Designer",
+      "regions": [
+        "Australia"
+      ],
+      "salary": "A$185k - A$210k",
+      "body": "Fennimoor makes farm management software used on 14,000 properties, from hobby orchards to cattle stations the size of a small country.\n\nThis Principal Product Designer role is for somebody who has shaped whole products before. You will define the design vision for our mobile and desktop apps, run the design system and coach six designers. We expect at least ten years of experience.\n\nWe work remotely from anywhere in Australia. Please include a portfolio link."
+    },
+    "b": {
+      "company": "Fennimoor",
+      "title": "Junior Product Designer",
+      "regions": [
+        "Australia"
+      ],
+      "salary": "A$80k - A$95k",
+      "body": "Fennimoor makes farm management software used on 14,000 properties, from hobby orchards to cattle stations the size of a small country.\n\nThis Junior Product Designer role is for somebody near the start of their career. You will design settings pages, icons and small improvements to existing flows, get feedback twice a week from a senior designer, and join farm visits to learn how people work. A degree, bootcamp or strong personal projects are all fine.\n\nWe work remotely from anywhere in Australia. Please include a portfolio link."
+    },
+    "same_job": false,
+    "why": "One is an entry-level design job and the other leads the design vision and coaches six designers."
+  },
+  {
+    "id": "d-dev-11",
+    "a": {
+      "company": "Quillfern",
+      "title": "Frontend Engineer, Checkout",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€70k - €90k",
+      "body": "Quillfern powers online shops for garden centres and plant nurseries. The Checkout team has five engineers and handles everything between “add to basket” and the delivery confirmation.\n\nWe are looking for a Frontend Engineer to improve the basket, address and payment screens. You will work in Vue and TypeScript, test with real shoppers and keep the page fast on old phones.\n\nWe expect three or more years of experience. We are remote across Europe and offer 27 days of leave plus your local public holidays."
+    },
+    "b": {
+      "company": "Quillfern",
+      "title": "Backend Engineer, Checkout",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€70k - €90k",
+      "body": "Quillfern powers online shops for garden centres and plant nurseries. The Checkout team has five engineers and handles everything between “add to basket” and the delivery confirmation.\n\nWe are looking for a Backend Engineer to improve order creation, stock reservation and payment retries. You will work in Elixir and PostgreSQL, design APIs for the storefront and keep the service stable under load.\n\nWe expect three or more years of experience. We are remote across Europe and offer 27 days of leave plus your local public holidays."
+    },
+    "same_job": false,
+    "why": "The Checkout team is filling two seats, one in Vue and one in Elixir."
+  },
+  {
+    "id": "d-dev-12",
+    "a": {
+      "company": "Culvera",
+      "title": "Customer Support Team Lead",
+      "regions": [
+        "LATAM"
+      ],
+      "salary": null,
+      "body": "Culvera helps small hotels manage reservations, cleaning and payments from a single screen. We serve 3,500 hotels in twelve countries, and most of them write to us in Spanish.\n\nYou will lead a team of eight support agents spread between Mexico City and Bogotá. You will plan shifts, review conversations each week, train new colleagues and step in when a case becomes difficult. Together with the product team you will decide which recurring problems should be fixed at the source.\n\nYou need at least two years of experience leading a support team, fluent Spanish and professional English. The position is fully remote, with occasional trips to visit customers."
+    },
+    "b": {
+      "company": "Culvera",
+      "title": "Líder de equipo de atención al cliente",
+      "regions": [
+        "Mexico",
+        "Colombia"
+      ],
+      "salary": null,
+      "body": "Culvera ayuda a hoteles pequeños a gestionar reservas, limpieza y pagos desde una sola pantalla. Atendemos a 3,500 hoteles en doce países, y la mayoría nos escribe en español.\n\nLiderarás un equipo de ocho agentes de soporte repartidos entre Ciudad de México y Bogotá. Planificarás los turnos, revisarás conversaciones cada semana, capacitarás a quienes se incorporen e intervendrás cuando un caso se complique. Junto con el equipo de producto decidirás qué problemas recurrentes conviene resolver de raíz.\n\nNecesitas al menos dos años de experiencia liderando un equipo de soporte, español fluido e inglés profesional. El puesto es totalmente remoto, con viajes ocasionales para visitar a clientes."
+    },
+    "same_job": true,
+    "why": "The Spanish posting translates the English one for the same eight-agent team."
+  },
+  {
+    "id": "d-dev-13",
+    "a": {
+      "company": "Tessaluna",
+      "title": "Sr. Data Engineer, Ingestion",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": "$130k - $160k",
+      "body": "Tessaluna collects satellite images of farmland and turns them into crop forecasts for grain traders and insurers. Every day about six terabytes of raw imagery arrive from four providers, each with its own quirks.\n\nYou will own the ingestion side of that story: the jobs that fetch, check and catalogue each scene before our scientists touch it. The stack is Python, Airflow, Postgres and object storage on Google Cloud. Expect to spend your first quarter replacing our oldest fetcher and adding data quality checks that catch bad scenes early.\n\nYou should have run production pipelines for several years and know what it feels like when an upstream provider changes a format without telling anyone."
+    },
+    "b": {
+      "company": "Tessaluna",
+      "title": "Senior Ingestion Data Engineer (Remote)",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": "$130k - $160k",
+      "body": "Tessaluna collects satellite images of farmland and turns them into crop forecasts for grain traders and insurers. Every day about six terabytes of raw imagery arrive from four providers, each with its own quirks.\n\nYou will own the ingestion side of that story: the jobs that fetch, check and catalogue each scene before our scientists touch it. The stack is Python, Airflow, Postgres and object storage on Google Cloud. Expect to spend your first quarter replacing our oldest fetcher and adding data quality checks that catch bad scenes early.\n\nYou should have run production pipelines for several years and know what it feels like when an upstream provider changes a format without telling anyone."
+    },
+    "same_job": true,
+    "why": "The titles only swap word order and add a remote tag, and the text is identical."
+  },
+  {
+    "id": "d-dev-14",
+    "a": {
+      "company": "Wickermoss",
+      "title": "Account Executive, Pacific Northwest",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$85k - $95k",
+      "body": "Wickermoss sells safety training software to construction companies. Deals usually take six to ten weeks and start with a safety director who is tired of paper.\n\nThis seat covers Washington, Oregon and Idaho. You will take over the 40 existing accounts there, build your own pipeline of general contractors from Seattle to Boise, and carry a yearly quota of $900k.\n\nWe are looking for three or more years of full-cycle B2B sales, ideally in construction or industrial software. On-target earnings are double the base salary, with no cap."
+    },
+    "b": {
+      "company": "Wickermoss",
+      "title": "Account Executive, Southeast",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$85k - $95k",
+      "body": "Wickermoss sells safety training software to construction companies. Deals usually take six to ten weeks and start with a safety director who is tired of paper.\n\nThis seat covers Georgia, Florida and the Carolinas. You will take over the 12 existing accounts there, build your own pipeline of general contractors from Raleigh to Tampa, and carry a yearly quota of $650k.\n\nWe are looking for three or more years of full-cycle B2B sales, ideally in construction or industrial software. On-target earnings are double the base salary, with no cap."
+    },
+    "same_job": false,
+    "why": "Each seat has its own states, its own quota and its own accounts."
+  },
+  {
+    "id": "d-dev-15",
+    "a": {
+      "company": "Umberlane",
+      "title": "Data Analyst",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£45k - £55k",
+      "body": "Umberlane lends bicycles, cargo bikes and e-bikes to people on a monthly plan. We operate in seven British cities.\n\nAs a Data Analyst you will sit in the marketing team. You will measure which campaigns bring riders who stay longer than three months, build the weekly acquisition report, and help the brand team plan city launches. Expect to work with ad platform exports, Looker and a head of marketing who loves a good chart.\n\nYou know SQL well and can explain uncertainty in plain words. Most of the team is remote."
+    },
+    "b": {
+      "company": "Umberlane",
+      "title": "Data Analyst",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£45k - £55k",
+      "body": "Umberlane lends bicycles, cargo bikes and e-bikes to people on a monthly plan. We operate in seven British cities.\n\nAs a Data Analyst you will sit in the fleet team. You will predict which bikes are due for repair, track theft and battery wear by neighbourhood, and help the workshops plan their stock of spare parts. Expect to work with sensor logs, Python notebooks and mechanics who will tell you when your model is wrong.\n\nYou know SQL well and can explain uncertainty in plain words. Most of the team is remote."
+    },
+    "same_job": false,
+    "why": "The marketing team and the fleet team are each hiring their own analyst for different work."
+  },
+  {
+    "id": "d-dev-16",
+    "a": {
+      "company": "Ferrowell",
+      "title": "Customer Support Representative",
+      "regions": [
+        "United States"
+      ],
+      "salary": null,
+      "body": "Are you a people person who loves solving problems? As a Customer Support Representative you will be the voice of our company. You will respond to customers by phone, email and chat, resolve issues quickly and record every contact in our system.\n\nWhat we are looking for\n- High school diploma or equivalent\n- 1+ year in a customer-facing job\n- Strong communication and multitasking skills\n- Availability on some weekends\n\nFerrowell operates 2,400 electric car chargers at motels and diners along US highways. Most callers are standing next to a car that will not charge. We offer paid training, health insurance and room to grow."
+    },
+    "b": {
+      "company": "Farrowell",
+      "title": "Customer Support Representative",
+      "regions": [
+        "United States"
+      ],
+      "salary": null,
+      "body": "Are you a people person who loves solving problems? As a Customer Support Representative you will be the voice of our brand. You will respond to customers by phone, email and chat, resolve issues quickly and record every contact in our system.\n\nWhat we are looking for\n- High school diploma or equivalent\n- 1+ year in a customer-facing job\n- Strong communication and multitasking skills\n- Availability during the holiday season\n\nFarrowell delivers fresh flowers from local florists in 30 states. Most callers want to know where a bouquet is. We offer paid training, health insurance and generous employee discounts."
+    },
+    "same_job": false,
+    "why": "The names differ by one letter, but one company runs car chargers and the other delivers flowers."
+  },
+  {
+    "id": "d-dev-17",
+    "a": {
+      "company": "Plinthra",
+      "title": "Frontend Engineer",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$125k - $150k",
+      "body": "Plinthra gives museums an easy way to publish their collections online. Some of our customers have two hundred objects and some have two million, and both expect the page to load instantly.\n\nWe need a Frontend Engineer who cares about accessibility as much as speed. You will work in TypeScript and React on the public collection viewer, improve our image zoom component, and help smaller museums move off their old websites. Our designers will ask for your opinion early, and you will ship to production in your first week.\n\nYou bring three years or more of frontend work, a good eye for detail and experience with screen reader testing."
+    },
+    "b": {
+      "company": "Plinthra",
+      "title": "Frontend Engineer",
+      "regions": [
+        "Ireland"
+      ],
+      "salary": "€85k - €105k",
+      "body": "Plinthra gives museums an easy way to publish their collections online. Some of our customers have two hundred objects and some have two million, and both expect the page to load instantly.\n\nWe need a Frontend Engineer who cares about accessibility as much as speed. You will work in TypeScript and React on the public collection viewer, improve our image zoom component, and help smaller museums move off their old websites. Our designers will ask for your opinion early, and you will ship to production in your first week.\n\nYou bring three years or more of frontend work, a good eye for detail and experience with screen reader testing."
+    },
+    "same_job": true,
+    "why": "The same text with pay shown in dollars for the US and in euros for Ireland."
+  },
+  {
+    "id": "d-dev-18",
+    "a": {
+      "company": "Nimbrel",
+      "title": "Product Designer",
+      "regions": [
+        "Europe",
+        "United Kingdom"
+      ],
+      "salary": "€65k - €80k",
+      "body": "Do you enjoy untangling dense screens that people depend on at work?\n\nNimbrel is the calendar tool that hospitals use to plan surgeries. Nurses open it forty times a day, yet the current interface has grown one button at a time since 2018.\n\nWe are hiring a Product Designer to rethink the planning board from the ground up. You will sit with schedulers, sketch early, prototype in Figma and stay with each feature until it ships. You will work with two product managers and five engineers, and you will be the second designer in the company.\n\nWe would like to see a portfolio with at least one complex, data-heavy product. We plan to hold interviews in January."
+    },
+    "b": {
+      "company": "Nimbrel",
+      "title": "Product Designer",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€65k - €80k",
+      "body": "Nimbrel is the calendar tool that hospitals use to plan surgeries. Nurses open it forty times a day, yet the current interface has grown one button at a time since 2018.\n\nWe are hiring a Product Designer to rethink the planning board from the ground up. You will sit with schedulers, sketch early, prototype in Figma and stay with each feature until it ships. You will work with one product manager and four engineers, and you will be the second designer in the company.\n\nWe would like to see a portfolio with at least one complex, data-heavy product. Experience in healthcare is welcome but not needed."
+    },
+    "same_job": true,
+    "why": "The project and the seat are the same, with a new opening question, updated team numbers and a new last line."
+  },
+  {
+    "id": "d-dev-19",
+    "a": {
+      "company": "Zephandra",
+      "title": "Payroll Specialist",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$65k - CA$78k",
+      "body": "Zephandra builds translation earbuds and the app that goes with them. Since 2019 we have grown from a garage in Halifax to 160 people in four time zones. We believe in short meetings, written decisions and real vacations.\n\nWe are looking for a Payroll Specialist who will run payroll for staff in Canada, the US and Portugal twice a month. You will answer pay questions, file remittances on time and keep our HR records accurate. Experience with multi-country payroll is important.\n\nWhat we offer: extended health benefits from day one, five weeks of paid leave, a home office budget of CA$1,500 and a yearly trip to Nova Scotia for the whole company."
+    },
+    "b": {
+      "company": "Zephandra",
+      "title": "Talent Acquisition Partner",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$80k - CA$95k",
+      "body": "Zephandra builds translation earbuds and the app that goes with them. Since 2019 we have grown from a garage in Halifax to 160 people in four time zones. We believe in short meetings, written decisions and real vacations.\n\nWe are looking for a Talent Acquisition Partner who will fill about 40 roles next year, mostly in engineering and hardware. You will run intake meetings, source candidates, coach interviewers and keep applicants informed at every step. Experience with technical hiring is important.\n\nWhat we offer: extended health benefits from day one, five weeks of paid leave, a home office budget of CA$1,500 and a yearly trip to Nova Scotia for the whole company."
+    },
+    "same_job": false,
+    "why": "Only the company paragraphs match; one job runs payroll and the other recruits."
+  },
+  {
+    "id": "d-dev-20",
+    "a": {
+      "company": "Sorrelby",
+      "title": "Revenue Operations Analyst",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£48k - £56k",
+      "body": "Sorrelby sells scheduling software to tutoring centres. Our sales, marketing and success teams all live in HubSpot, and right now they do not agree on what a qualified lead is.\n\nAs our first Revenue Operations Analyst you will settle that argument with data. You will clean up lifecycle stages and build the dashboards our leadership looks at on Monday mornings.\n\nYou need two years in revenue operations and enough SQL to check a number yourself."
+    },
+    "b": {
+      "company": "Sorrelby",
+      "title": "Revenue Operations Analyst",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$85k - CA$100k",
+      "body": "Sorrelby sells scheduling software to tutoring centres. Our sales, marketing and success teams all live in HubSpot, and right now they do not agree on what a qualified lead is.\n\nAs our first Revenue Operations Analyst you will settle that argument with data. You will clean up lifecycle stages and build the dashboards our leadership looks at on Monday mornings.\n\nYou need two years in revenue operations and enough SQL to check a number yourself."
+    },
+    "same_job": true,
+    "why": "It is the single first hire described in both ads, priced in pounds and in Canadian dollars."
+  },
+  {
+    "id": "d-dev-21",
+    "a": {
+      "company": "Bramwick",
+      "title": "Partner Manager",
+      "regions": [
+        "France"
+      ],
+      "salary": null,
+      "body": "Bramwick connects independent opticians with lens laboratories. In each country we grow through local partners: buying groups, trade associations and distributors.\n\nAs Partner Manager for France you will look after our agreements with eleven French buying groups, negotiate the next round of contracts and hit a partner revenue target of €1.4m. You will work from anywhere in France, speak native French and know the optical trade or a similar retail network. You report to the head of partnerships in Lyon.\n\nEach partner manager has a separate budget and target. The package includes a base salary, a quarterly bonus, a company phone and a rail pass."
+    },
+    "b": {
+      "company": "Bramwick",
+      "title": "Partner Manager",
+      "regions": [
+        "Italy"
+      ],
+      "salary": null,
+      "body": "Bramwick connects independent opticians with lens laboratories. In each country we grow through local partners: buying groups, trade associations and distributors.\n\nAs Partner Manager for Italy you will sign our first five Italian distributors, find a local trade association to work with and hit a partner revenue target of €600k. You will work from anywhere in Italy, speak native Italian and know the optical trade or a similar retail network. You report to the head of partnerships in Lyon.\n\nEach partner manager has a separate budget and target. The package includes a base salary, a quarterly bonus, a company phone and a rail pass."
+    },
+    "same_job": false,
+    "why": "The France and Italy seats have separate partners, targets and language requirements despite the shared title."
+  },
+  {
+    "id": "d-dev-22",
+    "a": {
+      "company": "Yarrowline",
+      "title": "QA Engineer",
+      "regions": [
+        "Spain"
+      ],
+      "salary": "€38k - €46k",
+      "body": "Yarrowline is a payroll engine for film and TV crews, where people change jobs every few weeks and union rules change with them. A rounding mistake in our software means that somebody's rent is late.\n\nThat is why we are adding a second QA Engineer. You will write end-to-end tests in Playwright, own the regression suite we run before each Thursday release, and sit with developers while features are still on the whiteboard. You will also have the right to stop a release.\n\nYou have three years in software testing, you read TypeScript without fear, and you can explain a bug so clearly that nobody needs to ask a follow-up question."
+    },
+    "b": {
+      "company": "yarrowline.io",
+      "title": "QA Engineer",
+      "regions": [
+        "Spain"
+      ],
+      "salary": null,
+      "body": "Yarrowline is a payroll engine for film and TV crews, where people change jobs every few weeks and union rules change with them. A rounding mistake in our software means that somebody's rent is late. That is why we are adding a second QA Engineer. You will write end-to-end tests in Playwright, own the regression suite we run before each Thursday release, and sit with developers while features are still on the whiteboard. You will also have the right to stop a release. You have three years in software testing, you read TypeScript without fear, and you can explain a bug so clearly that nobody needs to ask a follow-up question."
+    },
+    "same_job": true,
+    "why": "One copy uses the company's web address as its name and lost its line breaks, but the text is the same."
+  },
+  {
+    "id": "d-dev-23",
+    "a": {
+      "company": "Brindlecove",
+      "title": "Senior Backend Engineer",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$120k - CA$145k",
+      "body": "Brindlecove builds the software that public libraries use to lend e-books and audiobooks. More than 900 branches depend on us, and traffic doubles every Sunday evening.\n\nYou will join a team of six engineers and work mainly on the lending service, which is written in Go and backed by PostgreSQL. Your first project will be to redesign the waiting list so that readers get an accurate availability date.\n\nWe ask for five years of backend experience, a good understanding of relational databases and a taste for simple solutions."
+    },
+    "b": {
+      "company": "Brindlecove",
+      "title": "Ingénieur(e) backend senior",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$120k - CA$145k",
+      "body": "Brindlecove développe le logiciel que les bibliothèques publiques utilisent pour prêter des livres numériques et des livres audio. Plus de 900 succursales comptent sur nous, et le trafic double chaque dimanche soir.\n\nVous rejoindrez une équipe de six ingénieurs et travaillerez surtout sur le service de prêt, écrit en Go et adossé à PostgreSQL. Votre premier projet consistera à repenser la liste d'attente afin que les lecteurs obtiennent une date de disponibilité fiable.\n\nNous demandons cinq ans d'expérience en backend, une bonne maîtrise des bases de données relationnelles et le goût des solutions simples."
+    },
+    "same_job": true,
+    "why": "The French posting is a direct translation of the English one."
+  },
+  {
+    "id": "d-dev-24",
+    "a": {
+      "company": "Skarnholt",
+      "title": "Customer Success Manager",
+      "regions": [
+        "Germany"
+      ],
+      "salary": null,
+      "body": "At Skarnholt we build inspection software for wind farm operators. Technicians photograph blades, our models mark the damage, and the operator decides what to fix first.\n\nYou will look after about 30 customers, from family-owned parks to large utilities. That means running onboarding calls, reviewing usage every quarter, spotting accounts that are drifting away, and carrying feature requests back to product with the context that makes them useful.\n\nWe are looking for someone with two to four years in customer success or technical account management, fluent English and German, and the patience to explain the same chart in three different ways. You can work from anywhere in Germany and travel about once a month."
+    },
+    "b": {
+      "company": "Skarnholt",
+      "title": "Customer Success Manager (m/f/d) - Remote Germany",
+      "regions": [
+        "Germany"
+      ],
+      "salary": null,
+      "body": "At Skarnholt we build inspection software for wind farm operators. Technicians photograph blades, our models mark the damage, and the operator decides what to fix first.\n\nYou will look after about 30 customers, from family-owned parks to large utilities. That means running onboarding calls, reviewing usage every quarter, spotting accounts that are drifting away, and carrying feature requests back to product with the context that makes them useful.\n\nWe are looking for someone with two to four years in customer success or technical account management, fluent English and German, and the patience to explain the same chart in three different ways. You can work from anywhere in Germany and travel about once a month."
+    },
+    "same_job": true,
+    "why": "The title only gained a gender tag and a location; the text did not change."
+  },
+  {
+    "id": "d-dev-25",
+    "a": {
+      "company": "Orrinfield Health",
+      "title": "DevOps Engineer",
+      "regions": [
+        "Germany"
+      ],
+      "salary": null,
+      "body": "Join our growing engineering team as a DevOps Engineer. You will automate infrastructure on AWS, maintain CI/CD pipelines, improve monitoring and support developers in shipping safely.\n\nYour profile\n- At least three years in DevOps or system administration\n- Good knowledge of Docker, Kubernetes and Terraform\n- Scripting in Python or Bash\n- Team player with a hands-on mentality\n\nOrrinfield Health operates video consultations for dermatology patients, so data protection and uptime matter to us. We offer flexible hours, 30 days of holiday and modern equipment. Send us your CV and your earliest start date."
+    },
+    "b": {
+      "company": "Orrinfield Robotics",
+      "title": "DevOps Engineer",
+      "regions": [
+        "Germany"
+      ],
+      "salary": null,
+      "body": "Join our growing engineering team as a DevOps Engineer. You will automate infrastructure on Azure, maintain CI/CD pipelines, improve monitoring and support developers in shipping safely.\n\nYour profile\n- At least three years in DevOps or system administration\n- Good knowledge of Docker, Kubernetes and Ansible\n- Scripting in Python or Bash\n- Team player with a hands-on mentality\n\nOrrinfield Robotics builds autonomous forklifts for warehouses, so edge devices and on-site networks are part of the job. We offer flexible hours, 28 days of holiday and modern equipment. Send us your CV and your salary expectations."
+    },
+    "same_job": false,
+    "why": "The names share one word, but one company treats skin patients by video and the other builds forklifts."
+  },
+  {
+    "id": "d-dev-26",
+    "a": {
+      "company": "Cobblemere",
+      "title": "Senior Accountant",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£55k - £65k",
+      "body": "The finance team at Cobblemere is three people looking after eleven legal entities, and we need a fourth. Cobblemere sells replacement parts for commercial kitchens in nine countries, so multi-currency work is part of every day.\n\nResponsibilities\n- Own the month-end close for our UK and Irish entities\n- Prepare VAT returns and deal with HMRC queries\n- Reconcile intercompany balances\n- Support the annual audit\n\nRequirements\n- ACA, ACCA or CIMA qualified\n- Experience with NetSuite or a similar ERP\n- Comfortable explaining numbers to people who do not work in finance\n\nApply with a CV and a short note about the messiest reconciliation you have ever untangled."
+    },
+    "b": {
+      "company": "Cobblemere",
+      "title": "Senior Accountant",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": null,
+      "body": "The finance team at Cobblemere is three people looking after eleven legal entities, and we need a fourth. Cobblemere sells replacement parts for commercial kitchens in nine countries, so multi-currency work is part of every day.\n\nResponsibilities\n- Own the month-end close for our UK and Irish entities\n- Prepare VAT returns and deal with HMRC queries\n- Reconcile intercompany balances\n- Support the annual audit and the move to a new expenses tool\n\nRequirements\n- ACA, ACCA or CIMA qualified\n- Experience with NetSuite or a similar ERP\n- Comfortable explaining numbers to people who do not work in finance\n\nWe read every application and aim to answer within five working days."
+    },
+    "same_job": true,
+    "why": "Same team, duties and requirements; one bullet and the closing line were rewritten."
+  },
+  {
+    "id": "d-dev-27",
+    "a": {
+      "company": "Mistlefen",
+      "title": "Product Manager",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": null,
+      "body": "Mistlefen runs an online marketplace for handmade musical instruments. Buyers come from sixty countries, and sellers are usually one-person workshops.\n\nWe are hiring a Product Manager for Search and Discovery. Your users are buyers. You will decide how results are ranked, how filters work for twelve families of instruments, and how we recommend a cello to somebody who only typed “something warm”. You will run experiments with a data scientist and four engineers, and your main number is the share of searches that end in a saved item.\n\nFour years in product management and fluency with A/B testing are a must."
+    },
+    "b": {
+      "company": "Mistlefen",
+      "title": "Product Manager",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": null,
+      "body": "Mistlefen runs an online marketplace for handmade musical instruments. Buyers come from sixty countries, and sellers are usually one-person workshops.\n\nWe are hiring a Product Manager for Seller Payouts. Your users are the workshops. You will decide when money is released, how we handle refunds and customs fees, and which local bank transfers to support next. You will work with compliance, our payment provider and three engineers, and your main number is the time between a sale and money in the seller's account.\n\nFour years in product management and experience with payments or banking are a must."
+    },
+    "same_job": false,
+    "why": "One product manager owns search for buyers and the other owns payouts to sellers."
+  },
+  {
+    "id": "d-dev-28",
+    "a": {
+      "company": "Juniperra",
+      "title": "Executive Assistant",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$75k - $90k",
+      "body": "We are looking for an organized and proactive Executive Assistant to support our founders. You will manage calendars across time zones, book travel, prepare board materials and keep projects moving between meetings.\n\nRequirements\n- 3+ years supporting senior leaders\n- Excellent written communication\n- Discretion with confidential information\n- Comfortable in Google Workspace and Slack\n\nJuniperra is a 60-person startup that makes refillable cleaning products for offices. We are fully remote, offer unlimited paid time off and cover 100% of your health premiums. If you like variety and a fast pace, we would love to hear from you."
+    },
+    "b": {
+      "company": "Halewright",
+      "title": "Executive Assistant",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$70k - $85k",
+      "body": "We are looking for an organized and proactive Executive Assistant to support our CEO and COO. You will manage calendars across three offices, book travel, prepare meeting notes and keep projects moving between meetings.\n\nRequirements\n- 3+ years supporting senior leaders\n- Excellent written and verbal communication\n- Discretion with confidential information\n- Comfortable in Microsoft 365 and Teams\n\nHalewright is a 200-person firm that develops billing software for dental groups. We are remote-first, offer 20 days of paid time off and pay most of your health premiums. If you like variety and a fast pace, we would love to hear from you."
+    },
+    "same_job": false,
+    "why": "Two unrelated employers use nearly the same generic assistant text."
+  },
+  {
+    "id": "d-dev-29",
+    "a": {
+      "company": "Gantrivo",
+      "title": "Site Reliability Engineer",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "$145k - $175k",
+      "body": "Gantrivo runs the scheduling layer behind more than 200 container terminals. When our systems stall, cranes stop, so reliability is the product.\n\nAs a Site Reliability Engineer you will join a group of five who own our Kubernetes clusters, the deployment pipeline and the on-call program. In your first six months you will cut alert noise in half, move the last two services off hand-built virtual machines, and write the runbooks we keep promising ourselves.\n\nWe expect solid Linux and networking knowledge, real experience with Terraform, and calm during incidents. On-call is one week in six and is paid separately. Everyone works remotely, and we meet in person twice a year."
+    },
+    "b": {
+      "company": "Gantrivo",
+      "title": "Site Reliability Engineer",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$145k - $175k",
+      "body": "Gantrivo runs the scheduling layer behind more than 200 container terminals. When our systems stall, cranes stop, so reliability is the product.\n\nAs a Site Reliability Engineer you will join a group of five who own our Kubernetes clusters, the deployment pipeline and the on-call program. In your first six months you will cut alert noise in half, move the last two services off hand-built virtual machines, and write the runbooks we keep promising ourselves.\n\nWe expect solid Linux and networking knowledge, real experience with Terraform, and calm during incidents. On-call is one week in six and is paid separately. Everyone works remotely, and we meet in person twice a year."
+    },
+    "same_job": true,
+    "why": "One role advertised once for Canada and once for the United States with identical text and pay."
+  },
+  {
+    "id": "d-dev-30",
+    "a": {
+      "company": "Rooksend",
+      "title": "Financial Analyst",
+      "regions": [
+        "Netherlands"
+      ],
+      "salary": null,
+      "body": "Rooksend makes refrigeration sensors for supermarkets and pharmacies. Our finance team in the Netherlands works remotely most of the week and supports budget holders in six countries.\n\nIn this role you will work on the monthly reporting pack, the yearly budget and the questions that managers ask in between.\n\nAs a Financial Analyst you will collect the figures, check spending against budget and learn our planning model from the Senior Financial Analyst, who will be your manager. One or two years in finance or audit is enough.\n\nGood spoken English is required, and Dutch is a plus. We offer 28 days of leave, a pension plan and a travel card."
+    },
+    "b": {
+      "company": "Rooksend",
+      "title": "Senior Financial Analyst",
+      "regions": [
+        "Netherlands"
+      ],
+      "salary": null,
+      "body": "Rooksend makes refrigeration sensors for supermarkets and pharmacies. Our finance team in the Netherlands works remotely most of the week and supports budget holders in six countries.\n\nIn this role you will work on the monthly reporting pack, the yearly budget and the questions that managers ask in between.\n\nAs a Senior Financial Analyst you will own the planning model, present results to the leadership team and manage one Financial Analyst. We expect five to seven years in FP&A, ideally in a hardware business.\n\nGood spoken English is required, and Dutch is a plus. We offer 28 days of leave, a pension plan and a travel card."
+    },
+    "same_job": false,
+    "why": "The senior analyst owns the model and manages the person hired through the other ad."
+  }
+]

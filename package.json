@@ -1,8 +1,8 @@
 {
   "name": "matcha-signal-gate",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Deterministic pre-index signal gate, cross-ATS & bilingual deduplicator, onboarding classifier fix, PostgreSQL upsert migration, and 64-case eval workbench built from a live audit of matcha.fm.",
+  "description": "Three things I ran into using matcha.fm for my own job search, and a small working fix for each. Duplicate check, remote badge check and a PostgreSQL migration.",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -10,19 +10,18 @@
   },
   "scripts": {
     "test": "vitest run",
-    "test:watch": "vitest",
-    "eval": "tsx src/cli.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
+    "eval": "tsx eval/run.ts test",
     "dev": "vite --config web/vite.config.ts",
     "build": "vite build --config web/vite.config.ts",
     "preview": "vite preview --config web/vite.config.ts"
   },
   "dependencies": {
-    "lucide-react": "^0.475.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "@types/node": "^22.10.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",

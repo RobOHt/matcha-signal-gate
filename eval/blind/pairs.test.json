@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "d-test-01",
+    "a": {
+      "company": "Millrune",
+      "title": "Data Engineer",
+      "regions": [
+        "Poland"
+      ],
+      "salary": "€55k - €70k",
+      "body": "Millrune runs loyalty programmes for bakeries, bookshops and barbers that could never afford one alone. Nine million cards are active today. The data group has eight people and sits between product and sales.\n\nWe need a Data Engineer who keeps the raw material flowing. You will build pipelines from 40 till systems, model tables in dbt and Snowflake, set up freshness alerts and reduce our cloud bill.\n\nPython and SQL are daily tools. Contracts are permanent and open to candidates anywhere in Poland. You will have a personal training budget, private medical care, a sports card and a mentor for your first three months."
+    },
+    "b": {
+      "company": "Millrune",
+      "title": "Data Scientist",
+      "regions": [
+        "Poland"
+      ],
+      "salary": "€55k - €70k",
+      "body": "Millrune runs loyalty programmes for bakeries, bookshops and barbers that could never afford one alone. Nine million cards are active today. The data group has eight people and sits between product and sales.\n\nWe need a Data Scientist who finds meaning in the numbers. You will predict which customers are about to drift away, design experiments for new rewards, estimate the value of each campaign and present results to shop owners.\n\nPython and SQL are daily tools. Contracts are permanent and open to candidates anywhere in Poland. You will have a personal training budget, private medical care, a sports card and a mentor for your first three months."
+    },
+    "same_job": false,
+    "why": "The data engineer builds pipelines and the data scientist builds predictions, so these are two hires."
+  },
+  {
+    "id": "d-test-02",
+    "a": {
+      "company": "Underbough",
+      "title": "Account Executive",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$60k - $70k",
+      "body": "Underbough sells two separate products, each with its own sales team, and this opening belongs to Underbough Dispatch. Dispatch helps plumbing and electrical companies send the right person to the right house.\n\nYou will talk to owners with five to fifty vans, run demos from your home office and close eight to ten new customers a month. The average deal is $6,000 a year, and it takes about three weeks.\n\nTwo years of closing experience in small business sales will prepare you well. You get a base salary, commission from the first deal, health insurance and a laptop."
+    },
+    "b": {
+      "company": "Underbough",
+      "title": "Account Executive",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$140k - $160k",
+      "body": "Underbough sells two separate products, each with its own sales team, and this opening belongs to Underbough Atlas. Atlas helps insurance companies inspect property damage from drone images.\n\nYou will talk to claims directors at large carriers, coordinate pilots with legal and security teams and close four to six contracts a year. The average deal is $280,000 a year, and it takes about nine months.\n\nSeven years of closing experience in enterprise sales will prepare you well. You get a base salary, commission from the first deal, health insurance and a laptop."
+    },
+    "same_job": false,
+    "why": "One seller closes small trade businesses in weeks and the other sells a different product to insurers over months."
+  },
+  {
+    "id": "d-test-03",
+    "a": {
+      "company": "Wrenholm",
+      "title": "UX Researcher",
+      "regions": [
+        "Germany"
+      ],
+      "salary": "€68k - €80k",
+      "body": "Wrenholm designs ticket machines, departure boards and mobile tickets for public transport. People use our products while running for a train, often with a suitcase in one hand.\n\nAs a UX Researcher you will plan and run studies in stations, in the lab and over video. You will choose the right method for each question, recruit participants of all ages and abilities, and turn findings into recommendations that designers and engineers can use the next day. About a third of your time will go to accessibility studies.\n\nYou have at least three years of research experience with real products, you speak German and English, and you are not shy about approaching strangers on a platform."
+    },
+    "b": {
+      "company": "Wrenholm",
+      "title": "UX Researcher",
+      "regions": [
+        "Switzerland"
+      ],
+      "salary": "CHF 105k - CHF 120k",
+      "body": "Wrenholm designs ticket machines, departure boards and mobile tickets for public transport. People use our products while running for a train, often with a suitcase in one hand.\n\nAs a UX Researcher you will plan and run studies in stations, in the lab and over video. You will choose the right method for each question, recruit participants of all ages and abilities, and turn findings into recommendations that designers and engineers can use the next day. About a third of your time will go to accessibility studies.\n\nYou have at least three years of research experience with real products, you speak German and English, and you are not shy about approaching strangers on a platform."
+    },
+    "same_job": true,
+    "why": "The text matches word for word, with a Swiss franc range in one copy and a euro range in the other."
+  },
+  {
+    "id": "d-test-04",
+    "a": {
+      "company": "Foxmantle",
+      "title": "Social Media Manager",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£35k - £42k",
+      "body": "We're on the hunt for a creative Social Media Manager to grow our online presence. You'll plan and publish content on Instagram, TikTok, LinkedIn and YouTube, engage with our community, keep an eye on trends and report on what works.\n\nYou'll need:\n• 2–4 years managing brand accounts\n• Great copywriting and basic video editing\n• Experience with scheduling and analytics tools\n• A positive, can-do attitude\n\nFoxmantle designs waterproof jackets that can be repaired for life. You'll be part of a marketing team of six and work remotely with a monthly day together in Bristol. Perks include 25 days' holiday, a staff discount and a birthday day off."
+    },
+    "b": {
+      "company": "Silverthicket",
+      "title": "Social Media Manager",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£36k - £44k",
+      "body": "We're on the hunt for a creative Social Media Manager to take our channels to the next level. You'll plan and publish content on Instagram, TikTok, Facebook and Pinterest, engage with our community, keep an eye on trends and report on what works.\n\nYou'll need:\n• 2–4 years managing brand accounts\n• Great copywriting and basic photo editing\n• Experience with scheduling and analytics tools\n• A positive, can-do attitude\n\nSilverthicket makes natural shampoo bars for curly and grey hair. You'll be part of a marketing team of three and work remotely with a monthly day together in Cardiff. Perks include 28 days' holiday, free products and a birthday day off."
+    },
+    "same_job": false,
+    "why": "An outdoor clothing brand and a shampoo maker posted similar generic social media ads."
+  },
+  {
+    "id": "d-test-05",
+    "a": {
+      "company": "Cindertrail",
+      "title": "Inside Sales Representative",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$55k - $65k",
+      "body": "Backcountry guides, ski patrols and search teams rely on Cindertrail radios when there is no phone signal. We sell directly to them, mostly by phone.\n\nYou will answer incoming requests, call back old customers before the season begins, prepare quotes and work with the warehouse so that gear arrives on time.\n\nNo radio knowledge is needed, because we will teach you. Base pay comes with an uncapped monthly commission."
+    },
+    "b": {
+      "company": "Cindertrail, Inc.",
+      "title": "Inside Sales Representative",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$55k - $65k",
+      "body": "Backcountry guides, ski patrols and search teams rely on Cindertrail radios when there is no phone signal. We sell directly to them, mostly by phone.\n\nYou will answer incoming requests, call back old customers before the season begins, prepare quotes and work with the warehouse so that gear arrives on time.\n\nNo radio knowledge is needed, because we will teach you. Base pay comes with an uncapped monthly commission."
+    },
+    "same_job": true,
+    "why": "Cindertrail, Inc. is the legal name of Cindertrail, and the ad is identical."
+  },
+  {
+    "id": "d-test-06",
+    "a": {
+      "company": "Tamberlyn",
+      "title": "Développeur·se full stack",
+      "regions": [
+        "France"
+      ],
+      "salary": "€55k - €68k",
+      "body": "Tamberlyn fabrique un petit appareil qui indique aux agriculteurs la quantité d'eau dont leurs vignes ont réellement besoin. L'appareil est malin, mais la plupart des clients nous jugent sur l'application web, et celle-ci a besoin d'attention.\n\nEn tant que Développeur·se full stack, vous interviendrez des deux côtés : une interface React et une API Node.js qui reçoit les mesures de 20 000 capteurs. Cette année, nous voulons ajouter des comptes partagés pour les coopératives, des alertes plus claires et une version utilisable hors ligne sur le terrain.\n\nLes prérequis sont simples : trois ans de développement web, de bonnes habitudes en matière de tests et de Git, et l'envie de visiter un vignoble de temps en temps."
+    },
+    "b": {
+      "company": "Tamberlyn",
+      "title": "Full Stack Engineer",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€55k - €68k",
+      "body": "Tamberlyn makes a small device that tells farmers how much water their vines really need. The device is clever, but most customers judge us by the web app, and the web app needs attention.\n\nAs a Full Stack Engineer you will cover both sides: a React interface and a Node.js API that receives readings from 20,000 sensors. This year we want to add shared accounts for cooperatives, clearer alerts and a version that works offline in the field.\n\nRequirements are simple: three years of web development, good habits with tests and Git, and the wish to visit a vineyard now and then."
+    },
+    "same_job": true,
+    "why": "Both texts describe one full stack job for the vineyard sensor app, first in French and then in English."
+  },
+  {
+    "id": "d-test-07",
+    "a": {
+      "company": "Yewtide Technologies GmbH",
+      "title": "IT Support Engineer",
+      "regions": [
+        "Austria"
+      ],
+      "salary": "€42k - €50k",
+      "body": "Yewtide is a software company with 240 employees, and nearly all of them work from home. When a laptop refuses to start in Graz or a VPN drops in Porto, our internal IT team makes sure that the day is not lost.\n\nYou will be part of that team of four. You will answer tickets and chat messages, prepare and ship new laptops, manage accounts in Okta and Google Workspace, and write short guides so that people can help themselves. One of your first projects will be an automatic setup for Macs.\n\nYou know macOS and Windows well, you have two years in IT support, and you stay friendly at 8:55 on a Monday. English is enough, and German helps."
+    },
+    "b": {
+      "company": "Yewtide",
+      "title": "IT Support Engineer",
+      "regions": [
+        "Austria"
+      ],
+      "salary": null,
+      "body": "Yewtide is a software company with 240 employees, and nearly all of them work from home. When a laptop refuses to start in Graz or a VPN drops in Porto, our internal IT team makes sure that the day is not lost. You will be part of that team of four. You will answer tickets and chat messages, prepare and ship new laptops, manage accounts in Okta and Google Workspace, and write short guides so that people can help themselves. One of your first projects will be an automatic setup for Macs. You know macOS and Windows well, you have two years in IT support, and you stay friendly at 8:55 on a Monday. English is enough, and German helps."
+    },
+    "same_job": true,
+    "why": "The legal entity name and the brand name refer to one employer, and the text is the same."
+  },
+  {
+    "id": "d-test-08",
+    "a": {
+      "company": "Doverill",
+      "title": "Customer Support Team Lead",
+      "regions": [
+        "South Africa"
+      ],
+      "salary": "$30k - $36k",
+      "body": "Doverill rents e-scooters to delivery riders, who earn nothing while a scooter is broken. That is why our support desk is open from six in the morning until midnight, every day.\n\nAs a Support Team Lead you will be responsible for twelve representatives. You will write the shift plan, coach each person every two weeks, handle serious complaints and report service levels to the head of operations. You need three years in a contact centre, including at least one as a supervisor, and experience with workforce planning tools.\n\nThis is a remote job. We provide a headset, a laptop, a data allowance and medical aid."
+    },
+    "b": {
+      "company": "Doverill",
+      "title": "Customer Support Representative",
+      "regions": [
+        "South Africa"
+      ],
+      "salary": "$18k - $22k",
+      "body": "Doverill rents e-scooters to delivery riders, who earn nothing while a scooter is broken. That is why our support desk is open from six in the morning until midnight, every day.\n\nAs a Support Representative you will answer riders by phone and chat, walk them through quick fixes, book repairs and log each case. You will work in shifts of eight hours and aim to solve 40 cases a day. A school-leaving certificate, good English and a calm manner are enough to start, because we train you for three weeks.\n\nThis is a remote job. We provide a headset, a laptop, a data allowance and medical aid."
+    },
+    "same_job": false,
+    "why": "One person answers riders and the other manages the twelve people who do."
+  },
+  {
+    "id": "d-test-09",
+    "a": {
+      "company": "Kilnmoor",
+      "title": "Field Marketing Manager, East",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$95k - $110k",
+      "body": "Kilnmoor provides scheduling and safety software to ski resorts, water parks and climbing halls. Field marketers here own their region from start to finish: they choose the events, agree pipeline targets with the regional sales director and report on results.\n\nThe East position supports six account executives between Boston and Orlando. You will plan open days at water parks, sponsor an amusement trade show in Florida, and run a field budget of $250k. You should live in the Eastern time zone.\n\nYou bring four years of B2B marketing, experience with events and a driver's license. Travel is about 40%. We offer health insurance, a 401(k) with match and a season pass at any customer resort."
+    },
+    "b": {
+      "company": "Kilnmoor",
+      "title": "Field Marketing Manager, West",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$95k - $110k",
+      "body": "Kilnmoor provides scheduling and safety software to ski resorts, water parks and climbing halls. Field marketers here own their region from start to finish: they choose the events, agree pipeline targets with the regional sales director and report on results.\n\nThe West position supports nine account executives between Denver and San Diego. You will plan roadshows in ski towns, sponsor two resort conferences in Colorado and Utah, and run a field budget of $400k. You should live in the Mountain or Pacific time zone.\n\nYou bring four years of B2B marketing, experience with events and a driver's license. Travel is about 40%. We offer health insurance, a 401(k) with match and a season pass at any customer resort."
+    },
+    "same_job": false,
+    "why": "West and East are separate field marketing seats with their own events and budgets."
+  },
+  {
+    "id": "d-test-10",
+    "a": {
+      "company": "Kettlemoor",
+      "title": "Account Manager",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£40k - £48k",
+      "body": "Kettlemoor supplies tea, coffee and snacks to offices, and our customers stay with us for an average of five years. Account managers are the reason.\n\nYou will care for around 70 office customers, keep in touch with the people who place the orders, solve delivery problems the same day, and suggest new products when it makes sense. Renewals and upsells count towards a quarterly bonus.\n\nYou are a good listener, you have at least two years in account management or hospitality, and you can keep many small promises at once. We offer 26 days of holiday, a pension and a ridiculous amount of free tea."
+    },
+    "b": {
+      "company": "Kettlemoor",
+      "title": "Account Manager",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£42k - £50k",
+      "body": "Hello from the friendly people who keep office kitchens stocked!\n\nKettlemoor supplies tea, coffee and snacks to offices, and our customers stay with us for an average of five years. Account managers are the reason.\n\nYou will care for around 80 office customers, keep in touch with the people who place the orders, solve delivery problems the same day, and suggest new products when it makes sense. Renewals and upsells count towards a quarterly bonus.\n\nYou are a good listener, you have at least two years in account management or hospitality, and you can keep many small promises at once. We offer 26 days of holiday, a pension and private medical cover after probation."
+    },
+    "same_job": true,
+    "why": "It is the same account manager seat with a greeting added, slightly higher pay and an edited benefits line."
+  },
+  {
+    "id": "d-test-11",
+    "a": {
+      "company": "Birchwhistle",
+      "title": "Accounts Payable Specialist",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$58k - $68k",
+      "body": "Birchwhistle operates 60 after-school music programs and the software that runs them. Our finance team is seven people, fully remote, and proud of closing the books in four days.\n\nThe Accounts Payable Specialist makes sure that teachers, landlords and instrument suppliers are paid correctly and on time. You will process around 700 invoices a month, check expense claims, prepare weekly payment runs and keep vendor records clean.\n\nYou need two years of similar experience, good Excel skills and a careful eye."
+    },
+    "b": {
+      "company": "Birchwhistle",
+      "title": "Accounts Receivable Specialist",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$58k - $68k",
+      "body": "Birchwhistle operates 60 after-school music programs and the software that runs them. Our finance team is seven people, fully remote, and proud of closing the books in four days.\n\nThe Accounts Receivable Specialist makes sure that families, schools and grant partners pay us correctly and on time. You will send around 2,500 invoices a month, apply incoming payments, follow up on overdue balances and set up payment plans with tact.\n\nYou need two years of similar experience, good Excel skills and a careful eye."
+    },
+    "same_job": false,
+    "why": "Accounts payable and accounts receivable are two different jobs on the same finance team."
+  },
+  {
+    "id": "d-test-12",
+    "a": {
+      "company": "Glimmerock",
+      "title": "Senior iOS Engineer",
+      "regions": [
+        "Brazil"
+      ],
+      "salary": "$80k - $100k",
+      "body": "Glimmerock is a sleep app that does one odd thing well: it listens to your room, not to you, and tells you what keeps waking you up. Two million people use it every night.\n\nYou will join three other iOS engineers. Our app is written in Swift and SwiftUI, with a small C++ audio core. In the coming months we want to add a watch companion, lower battery use and rebuild the onboarding flow, and one of these projects will be yours.\n\nWe look for five years of iOS work, an app in the store that you are proud of, and respect for user privacy. Contractors are paid in US dollars each month."
+    },
+    "b": {
+      "company": "Glimmerock",
+      "title": "Senior iOS Engineer",
+      "regions": [
+        "Argentina"
+      ],
+      "salary": "$80k - $100k",
+      "body": "Glimmerock is a sleep app that does one odd thing well: it listens to your room, not to you, and tells you what keeps waking you up. Two million people use it every night.\n\nYou will join three other iOS engineers. Our app is written in Swift and SwiftUI, with a small C++ audio core. In the coming months we want to add a watch companion, lower battery use and rebuild the onboarding flow, and one of these projects will be yours.\n\nWe look for five years of iOS work, an app in the store that you are proud of, and respect for user privacy. Contractors are paid in US dollars each month."
+    },
+    "same_job": true,
+    "why": "Brazil and Argentina each got their own copy of an otherwise identical ad."
+  },
+  {
+    "id": "d-test-13",
+    "a": {
+      "company": "Oxbowden",
+      "title": "Marketing Automation Specialist",
+      "regions": [
+        "France"
+      ],
+      "salary": "€42k - €50k",
+      "body": "Oxbowden helps theatres and concert halls sell the seats that would otherwise stay empty. We send three million emails a month on behalf of our customers, and each one should feel as if a real person wrote it.\n\nYou will build and develop those campaigns in Braze. You will design journeys for first-time visitors, test subject lines, watch deliverability and prepare a monthly review for our ten largest venues. You will work with a copywriter, a designer and a data analyst.\n\nWe are looking for two years of experience with a marketing automation tool, basic HTML and CSS, and an eye for detail. A love of live performance is a nice extra."
+    },
+    "b": {
+      "company": "Oxbowden",
+      "title": "Spécialiste marketing automation (H/F)",
+      "regions": [
+        "France"
+      ],
+      "salary": "€42k - €50k",
+      "body": "Oxbowden aide les théâtres et les salles de concert à vendre les places qui resteraient vides. Nous envoyons trois millions d'e-mails par mois pour le compte de nos clients, et chacun devrait donner l'impression d'avoir été écrit par une vraie personne.\n\nVous créerez et ferez évoluer ces campagnes dans Braze. Vous concevrez des parcours pour les nouveaux spectateurs, testerez les objets des messages, surveillerez la délivrabilité et préparerez un bilan mensuel pour nos dix plus grandes salles. Vous travaillerez avec un rédacteur, une designer et un data analyst.\n\nNous recherchons deux ans d'expérience avec un outil d'automatisation marketing, des bases en HTML et CSS et le sens du détail. Aimer le spectacle vivant est un petit plus."
+    },
+    "same_job": true,
+    "why": "The French ad says the same thing as the English one, down to the ten largest venues."
+  },
+  {
+    "id": "d-test-14",
+    "a": {
+      "company": "Lorimbeck",
+      "title": "Marketing Coordinator",
+      "regions": [
+        "Ireland"
+      ],
+      "salary": "€36k - €42k",
+      "body": "Lorimbeck makes hearing aids that look like ordinary earphones. We sell online and through 500 audiologists, and marketing supports both channels from Dublin, Galway and a number of kitchen tables.\n\nThe Marketing Coordinator keeps things running. You will schedule social posts, update the website, order print materials, organise webinars and collect results in a weekly summary. This is a good second job for a person with a year or two of experience and a love of lists.\n\nWe offer a hybrid or remote setup within Ireland, health insurance, a bike scheme and free hearing tests for your family."
+    },
+    "b": {
+      "company": "Lorimbeck",
+      "title": "Senior Marketing Manager",
+      "regions": [
+        "Ireland"
+      ],
+      "salary": "€78k - €92k",
+      "body": "Lorimbeck makes hearing aids that look like ordinary earphones. We sell online and through 500 audiologists, and marketing supports both channels from Dublin, Galway and a number of kitchen tables.\n\nThe Senior Marketing Manager decides where we are going. You will own a yearly budget of €2m, choose agencies, plan two national campaigns, manage a team of four and report to the chief commercial officer. We expect eight years of experience, including brand and performance work for a consumer health product.\n\nWe offer a hybrid or remote setup within Ireland, health insurance, a bike scheme and free hearing tests for your family."
+    },
+    "same_job": false,
+    "why": "The coordinator handles daily tasks, while the senior manager owns the budget and a team of four."
+  },
+  {
+    "id": "d-test-15",
+    "a": {
+      "company": "Amberlathe",
+      "title": "Business Development Representative",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$50k - $60k",
+      "body": "Ready to kick-start your career in tech sales? We're looking for a hungry, coachable Business Development Representative to generate new pipeline. You'll research target accounts, make 60+ calls a day, send personalized emails and book qualified meetings for our closers.\n\nWho you are:\n- 0–2 years of sales experience\n- Competitive, resilient and curious\n- Comfortable with a CRM (we use HubSpot)\n- Organized and goal-driven\n\nAmberlathe sells quoting software to machine shops. You'll get a clear promotion path, weekly coaching and uncapped commission. We're remote across the US and get together in Milwaukee twice a year."
+    },
+    "b": {
+      "company": "Hathermill",
+      "title": "Business Development Representative",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$50k - $60k",
+      "body": "Ready to kick-start your career in tech sales? We're looking for a hungry, coachable Business Development Representative to fill the top of our funnel. You'll research target accounts, make 50+ calls a day, send personalized emails and book qualified meetings for our account executives.\n\nWho you are:\n- 0–2 years of sales experience\n- Competitive, resilient and curious\n- Comfortable with a CRM (we use Salesforce)\n- Organized and goal-driven\n\nHathermill sells tenant screening software to landlords. You'll get a clear promotion path, weekly coaching and uncapped commission. We're remote across the US and get together in Tampa twice a year."
+    },
+    "same_job": false,
+    "why": "Two different sales employers, one serving machine shops and one serving landlords, use the same template."
+  },
+  {
+    "id": "d-test-16",
+    "a": {
+      "company": "Zosterra",
+      "title": "Frontend Engineer",
+      "regions": [
+        "Portugal"
+      ],
+      "salary": "€48k - €60k",
+      "body": "Zosterra measures how much carbon seagrass meadows store and sells the resulting credits to companies that want honest numbers. The Registry team builds the public website where anyone can check a credit and trace it back to a meadow.\n\nWe are hiring a Frontend Engineer for this team. You will build maps, timelines and certificate pages in Next.js, keep them usable in six languages and make complex data easy to read. Experience with map libraries is useful.\n\nYou should have three years of experience and speak English well. We are remote within Portugal, meet in Setúbal every month and offer health insurance and 26 days of leave."
+    },
+    "b": {
+      "company": "Zosterra",
+      "title": "Backend Engineer",
+      "regions": [
+        "Portugal"
+      ],
+      "salary": "€48k - €60k",
+      "body": "Zosterra measures how much carbon seagrass meadows store and sells the resulting credits to companies that want honest numbers. The Registry team builds the public website where anyone can check a credit and trace it back to a meadow.\n\nWe are hiring a Backend Engineer for this team. You will build the ledger of credits in Kotlin, connect it to field measurements and make sure that no credit can be sold twice. Experience with audit trails is useful.\n\nYou should have three years of experience and speak English well. We are remote within Portugal, meet in Setúbal every month and offer health insurance and 26 days of leave."
+    },
+    "same_job": false,
+    "why": "The Registry team needs one engineer for maps and pages and another for the credit ledger."
+  },
+  {
+    "id": "d-test-17",
+    "a": {
+      "company": "Flintowe",
+      "title": "Financial Controller",
+      "regions": [
+        "Germany"
+      ],
+      "salary": "€75k - €90k",
+      "body": "Flintowe builds heat pumps for old apartment buildings and finances them for the owners. That makes us half engineering company and half lender, and our accounts are as interesting as that sounds.\n\nYou will lead the monthly and yearly close under HGB, manage two accountants, work with our auditors and improve the liquidity plan that our investors receive every quarter. In your first year you will also move us from DATEV exports in Excel to a proper reporting tool.\n\nYou have completed a degree in business or an equivalent qualification, have worked at least five years in accounting or controlling, and speak fluent German. You enjoy building structures instead of only managing them."
+    },
+    "b": {
+      "company": "Flintowe",
+      "title": "Financial Controller (m/w/d)",
+      "regions": [
+        "Germany"
+      ],
+      "salary": "€75k - €90k",
+      "body": "Flintowe baut Wärmepumpen für alte Mehrfamilienhäuser und finanziert sie für die Eigentümer. Damit sind wir halb Ingenieurbüro, halb Kreditgeber, und entsprechend spannend sieht unsere Buchhaltung aus.\n\nDu verantwortest die Monats- und Jahresabschlüsse nach HGB, führst zwei Buchhalter, arbeitest mit unseren Wirtschaftsprüfern zusammen und verbesserst die Liquiditätsplanung, die unsere Investoren jedes Quartal erhalten. Im ersten Jahr stellst du uns außerdem von DATEV-Exporten in Excel auf ein richtiges Reporting-Tool um.\n\nDu hast ein wirtschaftswissenschaftliches Studium oder eine vergleichbare Ausbildung abgeschlossen, bringst mindestens fünf Jahre Erfahrung in Buchhaltung oder Controlling mit und sprichst fließend Deutsch. Du hast Freude daran, Strukturen aufzubauen, statt sie nur zu verwalten."
+    },
+    "same_job": true,
+    "why": "The German version covers the same controller job, team size and first-year project as the English one."
+  },
+  {
+    "id": "d-test-18",
+    "a": {
+      "company": "Mossgrave",
+      "title": "Product Designer",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£60k - £72k",
+      "body": "Mossgrave delivers prescription medicine to people's doors in discreet boxes. There are five product designers here, and each one belongs to a different product group.\n\nThis vacancy is in the Patient group. You will design the mobile app where people renew prescriptions, ask a pharmacist questions and follow a delivery. The biggest challenge is trust: many users are older, unwell or both. You will run usability tests every other week and work with a content designer.\n\nWe look for three or more years of product design, a portfolio that shows your thinking, and good manners in feedback sessions."
+    },
+    "b": {
+      "company": "Mossgrave",
+      "title": "Product Designer",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£60k - £72k",
+      "body": "Mossgrave delivers prescription medicine to people's doors in discreet boxes. There are five product designers here, and each one belongs to a different product group.\n\nThis vacancy is in the Pharmacy Floor group. You will design the touchscreens our packing staff use to check labels, count tablets and report errors. The biggest challenge is speed without mistakes: users wear gloves and pack 90 boxes an hour. You will spend one day a week in the dispensary in Reading and work with a hardware engineer.\n\nWe look for three or more years of product design, a portfolio that shows your thinking, and good manners in feedback sessions."
+    },
+    "same_job": false,
+    "why": "One designer works on the patient app and the other on touchscreens for pharmacy packing staff."
+  },
+  {
+    "id": "d-test-19",
+    "a": {
+      "company": "Emberloom",
+      "title": "Interface Designer",
+      "regions": [
+        "Spain"
+      ],
+      "salary": "€42k - €52k",
+      "body": "Emberloom makes a smart oven for people who like baking more than they like settings. We are a team of 75, half in Valencia and half wherever they happen to live. Design has been at the centre of the company since the first prototype.\n\nOur Interface Designer shapes how the oven and its app behave. You will design touch screens, timers, error messages and recipe steps, build prototypes that run on the real device and test them in home kitchens. A strong interaction design portfolio is essential.\n\nEveryone gets a flexible schedule, 25 days of holiday, a monthly ingredient allowance and, naturally, an oven. Our working language is English, and Spanish lessons are free."
+    },
+    "b": {
+      "company": "Emberloom",
+      "title": "Brand Designer",
+      "regions": [
+        "Spain"
+      ],
+      "salary": "€42k - €52k",
+      "body": "Emberloom makes a smart oven for people who like baking more than they like settings. We are a team of 75, half in Valencia and half wherever they happen to live. Design has been at the centre of the company since the first prototype.\n\nOur Brand Designer shapes how Emberloom looks to the outside world. You will create packaging, campaign visuals, recipe books and trade fair stands, direct photographers and protect a visual identity that we care about. A strong print portfolio is essential.\n\nEveryone gets a flexible schedule, 25 days of holiday, a monthly ingredient allowance and, naturally, an oven. Our working language is English, and Spanish lessons are free."
+    },
+    "same_job": false,
+    "why": "A print and campaign designer and an interface designer do different work under the same company text."
+  },
+  {
+    "id": "d-test-20",
+    "a": {
+      "company": "Grovelark Careers",
+      "title": "Customer Onboarding Specialist",
+      "regions": [
+        "Australia"
+      ],
+      "salary": "A$75k - A$88k",
+      "body": "New customers decide in their first two weeks whether they will love Grovelark or forget about it. Our software helps childcare centres plan staff, meals and parent messages, and the people who run those centres have very little spare time.\n\nYou will guide about twelve new centres a month from contract to first published roster. That includes setup calls, importing their data, training sessions for educators and a check-in after thirty days. You will improve our onboarding checklist as you go and tell us what is confusing.\n\nExperience in childcare, teaching or software training is ideal. You will need a driver's licence for the occasional visit and a calm voice for the occasional crisis."
+    },
+    "b": {
+      "company": "Grovelark",
+      "title": "Customer Onboarding Specialist",
+      "regions": [
+        "Australia"
+      ],
+      "salary": "A$75k - A$88k",
+      "body": "New customers decide in their first two weeks whether they will love Grovelark or forget about it. Our software helps childcare centres plan staff, meals and parent messages, and the people who run those centres have very little spare time.\n\nYou will guide about twelve new centres a month from contract to first published roster. That includes setup calls, importing their data, training sessions for educators and a check-in after thirty days. You will improve our onboarding checklist as you go and tell us what is confusing.\n\nExperience in childcare, teaching or software training is ideal. You will need a driver's licence for the occasional visit and a calm voice for the occasional crisis."
+    },
+    "same_job": true,
+    "why": "Grovelark Careers is just the name of the company's hiring page."
+  },
+  {
+    "id": "d-test-21",
+    "a": {
+      "company": "Ironlarch",
+      "title": "Solutions Consultant",
+      "regions": [
+        "Sweden"
+      ],
+      "salary": null,
+      "body": "Ironlarch sells compliance software to forestry and paper companies. Before anyone signs a contract they want to see their own data in the product, and that is where you come in.\n\nAs our first Solutions Consultant you will prepare and deliver demos, answer security questionnaires, build small proofs of concept and hand clean notes to the implementation team after the deal is closed. You will support four account executives and take part in about ten customer calls a week.\n\nWe hope you bring presales or consulting experience, confidence in front of a sceptical room, and some knowledge of environmental regulation. English is our working language. Travel is limited to one or two trips a month."
+    },
+    "b": {
+      "company": "Ironlarch",
+      "title": "Solutions Consultant",
+      "regions": [
+        "Finland"
+      ],
+      "salary": null,
+      "body": "Ironlarch sells compliance software to forestry and paper companies. Before anyone signs a contract they want to see their own data in the product, and that is where you come in.\n\nAs our first Solutions Consultant you will prepare and deliver demos, answer security questionnaires, build small proofs of concept and hand clean notes to the implementation team after the deal is closed. You will support four account executives and take part in about ten customer calls a week.\n\nWe hope you bring presales or consulting experience, confidence in front of a sceptical room, and some knowledge of environmental regulation. English is our working language. Travel is limited to one or two trips a month."
+    },
+    "same_job": true,
+    "why": "The ad was cross-posted to Sweden and Finland without any change to the text."
+  },
+  {
+    "id": "d-test-22",
+    "a": {
+      "company": "Nettlequay",
+      "title": "Program Manager",
+      "regions": [
+        "Canada"
+      ],
+      "salary": null,
+      "body": "Nettlequay makes reusable shipping boxes and runs the network that brings them home. We are 180 people and a certified social enterprise.\n\nThe Program Manager on our Returns Network team opens new drop-off points. You will sign up corner shops and post offices, plan the rollout of 400 locations in Ontario and Quebec, and coordinate couriers, signage and training. Your success is measured by how many boxes come back within ten days.\n\nYou should have at least four years of program management behind you, a structured way of working and a sense of humour about delays. Benefits begin on your first day and include health coverage, RRSP matching and paid volunteer time."
+    },
+    "b": {
+      "company": "Nettlequay",
+      "title": "Program Manager",
+      "regions": [
+        "Canada"
+      ],
+      "salary": null,
+      "body": "Nettlequay makes reusable shipping boxes and runs the network that brings them home. We are 180 people and a certified social enterprise.\n\nThe Program Manager on our Hardware team brings new boxes to life. You will keep a schedule for moulds, samples and drop tests, manage two factories in Taiwan, and coordinate engineers, buyers and certification labs. Your success is measured by launching three new box sizes on time and on budget.\n\nYou should have at least four years of program management behind you, a structured way of working and a sense of humour about delays. Benefits begin on your first day and include health coverage, RRSP matching and paid volunteer time."
+    },
+    "same_job": false,
+    "why": "One program is a rollout of drop-off points and the other is the launch of new box sizes."
+  },
+  {
+    "id": "d-test-23",
+    "a": {
+      "company": "Candlewharf",
+      "title": "Supply Chain Planner",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$78k - $92k",
+      "body": "Candlewharf sells pantry staples by subscription: flour, rice, oil and coffee, delivered before you run out. Getting that timing right is a forecasting problem, and you will own it.\n\nKey tasks\n- Forecast demand for about 600 products\n- Place purchase orders and chase late suppliers\n- Set safety stock levels with the warehouse in Ohio\n- Report waste and stock-outs every Friday\n\nYou have worked in supply chain planning for at least three years, ideally with food. You know Excel deeply and have used a planning tool. We cover 90% of medical premiums and give every employee a free subscription."
+    },
+    "b": {
+      "company": "Candlewharf",
+      "title": "Supply Chain Planner",
+      "regions": [
+        "United States"
+      ],
+      "salary": null,
+      "body": "Update: this search is now open to candidates in all US time zones.\n\nCandlewharf sells pantry staples by subscription: flour, rice, oil and coffee, delivered before you run out. Getting that timing right is a forecasting problem, and you will own it.\n\nKey tasks\n- Forecast demand for about 600 products\n- Place purchase orders and negotiate lead times with suppliers\n- Set safety stock levels with the warehouse in Ohio\n- Report waste and stock-outs every Friday\n\nYou have worked in supply chain planning for at least three years, ideally with food. You know Excel deeply and have used a planning tool. We cover 90% of medical premiums and give every employee a free subscription."
+    },
+    "same_job": true,
+    "why": "The repost adds an update line and rewords one task for the same planner job."
+  },
+  {
+    "id": "d-test-24",
+    "a": {
+      "company": "Uplandish",
+      "title": "Coordinador/a de operaciones",
+      "regions": [
+        "Colombia"
+      ],
+      "salary": "$24k - $30k",
+      "body": "Uplandish vende excursiones de senderismo por los Andes guiadas por personas que crecieron allí. Nosotros nos encargamos de las reservas, los seguros y la logística, y los guías ponen la magia.\n\nLa persona que coordina operaciones mantiene cada viaje en orden antes de que empiece. Confirmarás el transporte y el alojamiento, revisarás los permisos, enviarás a los viajeros la lista de equipaje y estarás en contacto con los guías por radio y WhatsApp. Cuando el clima cambie los planes, serás tú quien encuentre el plan B.\n\nBuscamos a alguien con orden y calma, con dos años de experiencia en turismo, eventos o logística, español nativo y buen inglés. Puedes trabajar desde cualquier lugar de Colombia y participarás en al menos dos viajes al año."
+    },
+    "b": {
+      "company": "Uplandish",
+      "title": "Operations Coordinator",
+      "regions": [
+        "Colombia"
+      ],
+      "salary": null,
+      "body": "Uplandish sells hiking trips in the Andes that are guided by people who grew up there. We take care of bookings, insurance and logistics, and the guides supply the magic.\n\nThe Operations Coordinator keeps each trip in order before it starts. You will confirm transport and lodging, check permits, send travellers their packing lists and stay in contact with guides by radio and WhatsApp. When the weather changes the plans, you will be the one who finds plan B.\n\nWe need someone organised and calm, with two years of experience in tourism, events or logistics, native Spanish and good English. You can work from any part of Colombia, and you will join at least two trips a year."
+    },
+    "same_job": true,
+    "why": "One coordinator job in Colombia is advertised in Spanish and in English with matching details."
+  },
+  {
+    "id": "d-test-25",
+    "a": {
+      "company": "Bellwick Energy",
+      "title": "HR Generalist",
+      "regions": [
+        "Canada"
+      ],
+      "salary": null,
+      "body": "We are seeking an HR Generalist to support employees across the full employee life cycle. Reporting to the HR Director, you will coordinate recruitment, onboarding, benefits and performance reviews, maintain employee files and make sure that we follow provincial employment standards.\n\nQualifications\n- Diploma or degree in human resources\n- Three to five years in a generalist role\n- CPHR designation or working towards it\n- Strong interpersonal skills\n\nBellwick Energy installs and maintains geothermal systems for schools and hospitals in Alberta. Most of our staff are field technicians, so safety training and shift schedules will be a regular topic. We offer competitive pay and group benefits."
+    },
+    "b": {
+      "company": "Bellwick Games",
+      "title": "HR Generalist",
+      "regions": [
+        "Canada"
+      ],
+      "salary": null,
+      "body": "We are seeking an HR Generalist to support employees across the full employee life cycle. Reporting to the COO, you will coordinate recruitment, onboarding, benefits and performance reviews, maintain employee files and make sure that we follow provincial employment standards.\n\nQualifications\n- Diploma or degree in human resources\n- Three to five years in a generalist role\n- CPHR designation or working towards it\n- Strong interpersonal skills\n\nBellwick Games is an independent studio in Montreal that makes story-driven puzzle games. Most of our staff are artists and developers, so work permits and project contracts will be a regular topic. We offer competitive pay and group benefits."
+    },
+    "same_job": false,
+    "why": "Bellwick Energy installs geothermal systems and Bellwick Games makes puzzle games, so the shared word means nothing."
+  },
+  {
+    "id": "d-test-26",
+    "a": {
+      "company": "Oarstead",
+      "title": "Paid Media Specialist",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€40k - €50k",
+      "body": "Oarstead rents canoes, kayaks and paddle boards at 300 lakes and rivers, and everything is booked through our app. Our season is short, so each marketing euro has to work hard between April and September.\n\nYou will plan, launch and improve campaigns on Google, Meta and TikTok in five languages. You will write briefs for our video freelancer, test landing pages, adjust budgets to the weather forecast (really) and share results with station owners every two weeks.\n\nWe expect two or more years of hands-on campaign management, comfort with numbers and a tidy way of naming things. The position is permanent, with a four-day week from October to February."
+    },
+    "b": {
+      "company": "Oarstead",
+      "title": "Performance Marketer, Paid Media (100% Remote)",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€40k - €50k",
+      "body": "Oarstead rents canoes, kayaks and paddle boards at 300 lakes and rivers, and everything is booked through our app. Our season is short, so each marketing euro has to work hard between April and September.\n\nYou will plan, launch and improve campaigns on Google, Meta and TikTok in five languages. You will write briefs for our video freelancer, test landing pages, adjust budgets to the weather forecast (really) and share results with station owners every two weeks.\n\nWe expect two or more years of hands-on campaign management, comfort with numbers and a tidy way of naming things. The position is permanent, with a four-day week from October to February."
+    },
+    "same_job": true,
+    "why": "Paid Media Specialist and Performance Marketer are two names for the job in this one unchanged text."
+  },
+  {
+    "id": "d-test-27",
+    "a": {
+      "company": "Evermarsh",
+      "title": "Software Engineer II, Maps",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$140k - $165k",
+      "body": "Evermarsh draws flood maps that change by the hour. Cities, insurers and worried homeowners look at them whenever it rains for more than a day. The Maps team writes C++ and TypeScript and ships every second week.\n\nAt level II you work on features with clear goals, for example new color scales, faster tile loading or an export for city planners. You plan your own week, ask for help when you need it and review code from teammates. Two to five years of experience is typical.\n\nYou will find a kind and curious group here. We pay for home internet, offer 14 weeks of parental leave and close between Christmas and New Year."
+    },
+    "b": {
+      "company": "Evermarsh",
+      "title": "Staff Software Engineer, Maps",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$215k - $250k",
+      "body": "Evermarsh draws flood maps that change by the hour. Cities, insurers and worried homeowners look at them whenever it rains for more than a day. The Maps team writes C++ and TypeScript and ships every second week.\n\nAt Staff level you work on problems without clear goals. You will decide how we move from hourly to live maps, align three teams around one data format, and raise the quality bar through reviews and design sessions. Ten years of experience is typical, including leadership of projects that lasted more than a year.\n\nYou will find a kind and curious group here. We pay for home internet, offer 14 weeks of parental leave and close between Christmas and New Year."
+    },
+    "same_job": false,
+    "why": "The level II seat takes on scoped features and the Staff seat leads work across three teams."
+  },
+  {
+    "id": "d-test-28",
+    "a": {
+      "company": "Copperlantern",
+      "title": "Frontend Engineer (React)",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$130k - $155k",
+      "body": "Copperlantern sells the software behind 4,000 weddings, conferences and school reunions every month. You will join the Seating team, a crew of four that handles floor plans, guest lists and last-minute changes.\n\nOn the frontend, that means a canvas-based editor in React where a planner can drag forty tables around without a hiccup. You will improve its performance, add touch support and fix the undo button for good.\n\nThe team releases on Tuesdays, never on Fridays, and nobody works on event weekends unless they are on call. You have at least three years of experience and like explaining your choices. We cover medical, dental and vision insurance in full, and you can work from any US state."
+    },
+    "b": {
+      "company": "Copperlantern",
+      "title": "Backend Engineer (Rails)",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$130k - $155k",
+      "body": "Copperlantern sells the software behind 4,000 weddings, conferences and school reunions every month. You will join the Seating team, a crew of four that handles floor plans, guest lists and last-minute changes.\n\nOn the backend, that means Rails services that keep every planner, caterer and venue in sync while forty tables move around. You will improve conflict handling, add webhooks and fix our slowest import for good.\n\nThe team releases on Tuesdays, never on Fridays, and nobody works on event weekends unless they are on call. You have at least three years of experience and like explaining your choices. We cover medical, dental and vision insurance in full, and you can work from any US state."
+    },
+    "same_job": false,
+    "why": "One seat is a React floor plan editor and the other is the Rails sync service behind it."
+  },
+  {
+    "id": "d-test-29",
+    "a": {
+      "company": "Ottermere",
+      "title": "Community Manager",
+      "regions": [
+        "Philippines"
+      ],
+      "salary": null,
+      "body": "Ottermere makes a drawing tablet for children and a gallery where they can share what they draw. Parents trust us with their kids' work, and our moderators keep that gallery kind.\n\nThe Community Manager leads that effort online. You will welcome new families, run monthly drawing challenges, handle reports together with our trust and safety partner, and share what parents tell you with the product team. You will also write our community guidelines in language that an eight-year-old understands.\n\nGood candidates have managed an online community before, write warm and correct English, and stay polite when others do not. Working hours are flexible as long as you can overlap three hours with Singapore."
+    },
+    "b": {
+      "company": "Ottermere",
+      "title": "Community Manager",
+      "regions": [
+        "Indonesia"
+      ],
+      "salary": null,
+      "body": "Ottermere makes a drawing tablet for children and a gallery where they can share what they draw. Parents trust us with their kids' work, and our moderators keep that gallery kind.\n\nThe Community Manager leads that effort online. You will welcome new families, run monthly drawing challenges, handle reports together with our trust and safety partner, and share what parents tell you with the product team. You will also write our community guidelines in language that an eight-year-old understands.\n\nGood candidates have managed an online community before, write warm and correct English, and stay polite when others do not. Working hours are flexible as long as you can overlap three hours with Singapore."
+    },
+    "same_job": true,
+    "why": "Nothing but the country tag changes between the two copies."
+  },
+  {
+    "id": "d-test-30",
+    "a": {
+      "company": "Zincara",
+      "title": "Sr. Machine Learning Engineer, Ranking",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$180k - $220k",
+      "body": "Zincara helps people find a therapist who fits them. When somebody describes what they are going through, our ranking model decides which ten profiles they see first, and that order matters a great deal.\n\nYou will own that model. The current version is a gradient-boosted tree trained on booked sessions. You will improve its features, test for bias between groups, and decide whether a neural approach is worth the extra cost. You will work with two clinicians, who review results by hand every month, and with the backend team that serves predictions.\n\nIdeally you have shipped ranking or recommendation systems before, you write solid Python, and you know when not to use machine learning."
+    },
+    "b": {
+      "company": "Zincara",
+      "title": "Senior Ranking Engineer, Machine Learning (Remote)",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$180k - $220k",
+      "body": "Zincara helps people find a therapist who fits them. When somebody describes what they are going through, our ranking model decides which ten profiles they see first, and that order matters a great deal.\n\nYou will own that model. The current version is a gradient-boosted tree trained on booked sessions. You will improve its features, test for bias between groups, and decide whether a neural approach is worth the extra cost. You will work with two clinicians, who review results by hand every month, and with the backend team that serves predictions.\n\nIdeally you have shipped ranking or recommendation systems before, you write solid Python, and you know when not to use machine learning."
+    },
+    "same_job": true,
+    "why": "Both titles name a senior machine learning engineer for ranking, and the text is unchanged."
+  },
+  {
+    "id": "d-test-31",
+    "a": {
+      "company": "Vesperlyn",
+      "title": "Data Scientist",
+      "regions": [
+        "Spain"
+      ],
+      "salary": "€50k - €62k",
+      "body": "Vesperlyn predicts electricity prices for small solar producers, so that they know when to sell and when to store.\n\nYou will improve the models that make those forecasts. You will work with weather data, grid data and fifteen years of market history, and you will know the next morning whether you were right.\n\nWe ask for a solid base in statistics, three years of experience with Python and time series, and the ability to explain a model to somebody who has never studied mathematics. Knowledge of the energy market is a plus."
+    },
+    "b": {
+      "company": "Vesperlyn",
+      "title": "Científico/a de datos",
+      "regions": [
+        "Spain"
+      ],
+      "salary": "€50k - €62k",
+      "body": "Vesperlyn predice los precios de la electricidad para pequeños productores solares, de modo que sepan cuándo vender y cuándo almacenar.\n\nMejorarás los modelos que generan esas predicciones. Trabajarás con datos meteorológicos, datos de la red y quince años de historia del mercado, y a la mañana siguiente sabrás si acertaste.\n\nPedimos una base sólida en estadística, tres años de experiencia con Python y series temporales, y la capacidad de explicar un modelo a alguien que nunca ha estudiado matemáticas. Se valorará el conocimiento del mercado energético."
+    },
+    "same_job": true,
+    "why": "The Spanish text is a full translation of the English posting for the same price-forecasting job."
+  },
+  {
+    "id": "d-test-32",
+    "a": {
+      "company": "Jackdawe",
+      "title": "Senior Backend Engineer",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£75k - £90k",
+      "body": "Jackdawe is a secure messenger for hospital staff: ward nurses, porters and the pharmacist on night shift. Our Messaging team has eight people and is looking for two more engineers, one for each side of the product.\n\nThis is the backend role. You will look after the delivery service, written in Erlang, and make sure that an urgent message never gets lost between two servers. Your first task will be message retention rules for different hospital trusts.\n\nYou will join a short daily call, pair when it makes sense and visit a hospital twice a year. We expect five years of relevant experience. We offer private medical insurance, a 6% pension contribution and 30 days off."
+    },
+    "b": {
+      "company": "Jackdawe",
+      "title": "Senior Frontend Engineer",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£75k - £90k",
+      "body": "Jackdawe is a secure messenger for hospital staff: ward nurses, porters and the pharmacist on night shift. Our Messaging team has eight people and is looking for two more engineers, one for each side of the product.\n\nThis is the frontend role. You will look after the web and desktop clients, written in TypeScript and Electron, and make sure that an urgent message never gets lost in a busy screen. Your first task will be read receipts that work for groups.\n\nYou will join a short daily call, pair when it makes sense and visit a hospital twice a year. We expect five years of relevant experience. We offer private medical insurance, a 6% pension contribution and 30 days off."
+    },
+    "same_job": false,
+    "why": "The text announces two hires, and these are the frontend one and the backend one."
+  },
+  {
+    "id": "d-test-33",
+    "a": {
+      "company": "Loamdrift",
+      "title": "Country Manager",
+      "regions": [
+        "Spain"
+      ],
+      "salary": null,
+      "body": "Loamdrift is a marketplace where households buy surplus fruit and vegetables straight from growers. We are active in four countries and will open two more this year.\n\nYou will launch and lead Spain. That means finding the first 200 growers, above all in Murcia and Almería, hiring a local team of five, and reaching 30,000 active households in twelve months. You will be responsible for the Spanish budget and for its results. Native Spanish is required.\n\nYou report to our COO and get shares in the company."
+    },
+    "b": {
+      "company": "Loamdrift",
+      "title": "Country Manager",
+      "regions": [
+        "Poland"
+      ],
+      "salary": null,
+      "body": "Loamdrift is a marketplace where households buy surplus fruit and vegetables straight from growers. We are active in four countries and will open two more this year.\n\nYou will launch and lead Poland. That means finding the first 120 growers, above all around Lublin and Grójec, hiring a local team of four, and reaching 20,000 active households in twelve months. You will be responsible for the Polish budget and for its results. Native Polish is required.\n\nYou report to our COO and get shares in the company."
+    },
+    "same_job": false,
+    "why": "Each country manager launches one country with a separate budget, team and language."
+  },
+  {
+    "id": "d-test-34",
+    "a": {
+      "company": "Inkwarren",
+      "title": "Technical Writer",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": "$75k - $95k",
+      "body": "Developers meet Inkwarren through our documentation long before they talk to a person. We make an API for generating invoices, contracts and labels as PDF files, and our docs deserve more attention than two busy engineers can give them.\n\nWhat the job looks like:\n* Rewrite the getting-started guide and keep it under five minutes\n* Document new endpoints before they are released\n* Maintain code samples in four languages\n* Meet the support team every two weeks to find gaps in the docs\n\nWhat helps: a few years of writing for developers, basic skills in JavaScript or Python, and the courage to delete pages.\n\nOur process is short: one call, one paid writing task and a final chat with the founders."
+    },
+    "b": {
+      "company": "Inkwarren",
+      "title": "Technical Writer",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": "$75k - $95k",
+      "body": "Developers meet Inkwarren through our documentation long before they talk to a person. We make an API for generating invoices, contracts and labels as PDF files, and our docs deserve more attention than two busy engineers can give them.\n\nWhat the job looks like:\n* Rewrite the getting-started guide and keep it under five minutes\n* Document new endpoints before they are released\n* Maintain code samples in four languages\n* Watch support tickets for gaps in the docs\n\nWhat helps: a few years of writing for developers, basic skills in JavaScript or Python, and the courage to delete pages.\n\nPlease send two writing samples and a link to documentation you admire."
+    },
+    "same_job": true,
+    "why": "One bullet and the closing line changed, while the job itself stayed the same."
+  },
+  {
+    "id": "d-test-35",
+    "a": {
+      "company": "Xylomer",
+      "title": "Associate Product Manager",
+      "regions": [
+        "Singapore"
+      ],
+      "salary": null,
+      "body": "Xylomer sells laboratory software to biotech companies. Scientists plan experiments in it, record results and share them with regulators.\n\nProduct managers here spend at least one day a month in a customer's lab. Every week you will talk to scientists, shape what we build next and check whether the last release helped.\n\nThe Associate Product Manager learns the craft beside an experienced PM and looks after smaller features in the inventory module. One year in product, support or research is enough to apply.\n\nWe have an office in Singapore, but you may work from home as often as you like. Relocation support is available."
+    },
+    "b": {
+      "company": "Xylomer",
+      "title": "Group Product Manager",
+      "regions": [
+        "Singapore"
+      ],
+      "salary": null,
+      "body": "Xylomer sells laboratory software to biotech companies. Scientists plan experiments in it, record results and share them with regulators.\n\nProduct managers here spend at least one day a month in a customer's lab. Every week you will talk to scientists, shape what we build next and check whether the last release helped.\n\nThe Group Product Manager leads four product managers, sets the yearly roadmap across all modules and presents it to the board. You need eight or more years in product, at least three of them managing other PMs.\n\nWe have an office in Singapore, but you may work from home as often as you like. Relocation support is available."
+    },
+    "same_job": false,
+    "why": "A trainee product manager and a manager of four product managers cannot be the same opening."
+  },
+  {
+    "id": "d-test-36",
+    "a": {
+      "company": "Alderquist",
+      "title": "Senior Backend Engineer",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€80k - €100k",
+      "body": "Alderquist runs ticketing for football clubs, museums and a surprising number of zoos. Engineering is split into small teams, and each one hires for itself.\n\nThe Access Control team is looking for a Senior Backend Engineer. It writes the software behind gate scanners and turnstiles, so a slow response means a queue of 20,000 people in the rain. You will work in Go on embedded gateways, design for stadiums with poor connections and spend some match days on site.\n\nYou bring five years of backend experience and can live anywhere in Europe."
+    },
+    "b": {
+      "company": "Alderquist",
+      "title": "Senior Backend Engineer",
+      "regions": [
+        "Europe"
+      ],
+      "salary": "€80k - €100k",
+      "body": "Alderquist runs ticketing for football clubs, museums and a surprising number of zoos. Engineering is split into small teams, and each one hires for itself.\n\nThe Pricing team is looking for a Senior Backend Engineer. It decides what a ticket costs at any given moment, based on demand, weather and opponent. You will work in Scala on streaming jobs, build simulation tools for club finance directors and defend your numbers in front of them.\n\nYou bring five years of backend experience and can live anywhere in Europe."
+    },
+    "same_job": false,
+    "why": "The Access Control team and the Pricing team are hiring separately for unrelated systems."
+  },
+  {
+    "id": "d-test-37",
+    "a": {
+      "company": "Lanternique",
+      "title": "Motion Designer",
+      "regions": [
+        "Italy"
+      ],
+      "salary": "€45k - €55k",
+      "body": "Lanternique produces short explainer films for science museums, schools and a few very patient pharmaceutical companies. Our studio is 25 people in nine countries.\n\nYou will turn storyboards into finished animation in After Effects and Cinema 4D, usually two or three films at a time. You will propose a visual idea at the start and stay with the film until the sound mix.\n\nSend a showreel of up to 90 seconds and tell us exactly what you did on each piece."
+    },
+    "b": {
+      "company": "Lanternique",
+      "title": "Motion Designer",
+      "regions": [
+        "Greece"
+      ],
+      "salary": "€45k - €55k",
+      "body": "Lanternique produces short explainer films for science museums, schools and a few very patient pharmaceutical companies. Our studio is 25 people in nine countries.\n\nYou will turn storyboards into finished animation in After Effects and Cinema 4D, usually two or three films at a time. You will propose a visual idea at the start and stay with the film until the sound mix.\n\nSend a showreel of up to 90 seconds and tell us exactly what you did on each piece."
+    },
+    "same_job": true,
+    "why": "One studio role is listed for Italy and again for Greece with the same words and pay."
+  },
+  {
+    "id": "d-test-38",
+    "a": {
+      "company": "Saltmarrow",
+      "title": "Sales Operations Manager",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$105k - CA$125k",
+      "body": "Saltmarrow provides booking and payment tools to diving schools, sailing clubs and surf camps. Our sales team has grown from four to nineteen people in eighteen months, and the processes have not kept up.\n\nThe Sales Operations Manager will bring order without bureaucracy. You will redesign territories and quotas, run the weekly forecast, manage our Salesforce setup with an outside consultant, and calculate commissions correctly and on time. You will report to the VP of Sales and have one analyst on your team.\n\nRequired: five years in sales operations, strong Salesforce knowledge and the ability to say no kindly. Nice to have: you can sail, dive or at least swim."
+    },
+    "b": {
+      "company": "Saltmarrow",
+      "title": "Sales Operations Manager",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "US$76k - US$90k",
+      "body": "Saltmarrow provides booking and payment tools to diving schools, sailing clubs and surf camps. Our sales team has grown from four to nineteen people in eighteen months, and the processes have not kept up.\n\nThe Sales Operations Manager will bring order without bureaucracy. You will redesign territories and quotas, run the weekly forecast, manage our Salesforce setup with an outside consultant, and calculate commissions correctly and on time. You will report to the VP of Sales and have one analyst on your team.\n\nRequired: five years in sales operations, strong Salesforce knowledge and the ability to say no kindly. Nice to have: you can sail, dive or at least swim."
+    },
+    "same_job": true,
+    "why": "The pay is one range converted between Canadian and US dollars, and the rest is identical."
+  },
+  {
+    "id": "d-test-39",
+    "a": {
+      "company": "Gorsedale",
+      "title": "Account Executive - Midwest",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$80k - $90k",
+      "body": "Gorsedale sells energy management software to school districts. Budgets are tight and decisions go through a school board, so our salespeople need patience and a good pair of shoes.\n\nYour patch is Illinois, Wisconsin and Indiana. It includes 1,500 districts, of which 85 are customers today. You will inherit an active pipeline from a colleague who moved into management, and your annual target is $1.1m in new contracts. Regular trips to Chicago, Milwaukee and Indianapolis are part of the job.\n\nYou should have sold to the public sector for at least three years and understand tenders. The package includes base salary plus commission, a car allowance and full benefits."
+    },
+    "b": {
+      "company": "Gorsedale",
+      "title": "Account Executive - Mountain States",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$80k - $90k",
+      "body": "Gorsedale sells energy management software to school districts. Budgets are tight and decisions go through a school board, so our salespeople need patience and a good pair of shoes.\n\nYour patch is Colorado, Utah and Arizona. It includes 450 districts, of which only 20 are customers today. You will build a pipeline almost from zero, and your annual target is $700k in new contracts. Regular trips to Denver, Salt Lake City and Phoenix are part of the job.\n\nYou should have sold to the public sector for at least three years and understand tenders. The package includes base salary plus commission, a car allowance and full benefits."
+    },
+    "same_job": false,
+    "why": "Two patches with their own states, customers and annual targets mean two hires."
+  },
+  {
+    "id": "d-test-40",
+    "a": {
+      "company": "Verdigrove",
+      "title": "Verdigrove | People Operations Manager (f/m/x) | Berlin or Remote",
+      "regions": [
+        "Germany"
+      ],
+      "salary": null,
+      "body": "Verdigrove plans and installs green roofs. Half of our 130 colleagues work on rooftops and the other half work at laptops, and both groups need a people team that understands them.\n\nIn this job you will run contracts, onboarding and leave management, introduce a new HR system, support managers in difficult conversations and prepare us for our first works council election. You will lead one HR generalist and report to the managing director.\n\nYou bring at least five years in HR in Germany, a firm grip on labour law, very good German and good English. Office days in Berlin are optional, but please plan to visit our building sites a few times a year."
+    },
+    "b": {
+      "company": "Verdigrove",
+      "title": "People Operations Manager",
+      "regions": [
+        "Germany"
+      ],
+      "salary": null,
+      "body": "Verdigrove plans and installs green roofs. Half of our 130 colleagues work on rooftops and the other half work at laptops, and both groups need a people team that understands them.\n\nIn this job you will run contracts, onboarding and leave management, introduce a new HR system, support managers in difficult conversations and prepare us for our first works council election. You will lead one HR generalist and report to the managing director.\n\nYou bring at least five years in HR in Germany, a firm grip on labour law, very good German and good English. Office days in Berlin are optional, but please plan to visit our building sites a few times a year."
+    },
+    "same_job": true,
+    "why": "One title carries the company name, a gender tag and the location; the posting is the same."
+  },
+  {
+    "id": "d-test-41",
+    "a": {
+      "company": "Heronvale",
+      "title": "Security Engineer",
+      "regions": [
+        "United States"
+      ],
+      "salary": "$165k - $195k",
+      "body": "Heronvale stores building plans for architects and fire departments. A leak would be bad for our customers and worse for the people inside those buildings.\n\nYou will be our second Security Engineer. Your work will cover threat modelling with product teams, hardening our AWS accounts, running the bug bounty programme and leading the yearly penetration test.\n\nWe need someone with four or more years in application or cloud security who can read code, fix what they find and explain risk without scaring everyone."
+    },
+    "b": {
+      "company": "Heronvale",
+      "title": "Security Engineer",
+      "regions": [
+        "United Kingdom"
+      ],
+      "salary": "£95k - £115k",
+      "body": "Heronvale stores building plans for architects and fire departments. A leak would be bad for our customers and worse for the people inside those buildings.\n\nYou will be our second Security Engineer. Your work will cover threat modelling with product teams, hardening our AWS accounts, running the bug bounty programme and leading the yearly penetration test.\n\nWe need someone with four or more years in application or cloud security who can read code, fix what they find and explain risk without scaring everyone."
+    },
+    "same_job": true,
+    "why": "The same second security hire is priced in dollars for the US and in pounds for the UK."
+  },
+  {
+    "id": "d-test-42",
+    "a": {
+      "company": "Lindrove",
+      "title": "Full Stack Developer",
+      "regions": [
+        "Europe"
+      ],
+      "salary": null,
+      "body": "We are looking for a talented Full Stack Developer to join our dynamic team. You will develop new features from concept to deployment, write clean and maintainable code, take part in code reviews and work closely with product and design.\n\nTech stack: React, Node.js, MongoDB, Docker\n\nYour skills\n- 3+ years of full stack development\n- Solid understanding of REST APIs\n- Experience with agile methods\n- Fluent English\n\nLindrove develops a booking platform for driving schools. Learners reserve lessons, instructors manage their cars, and school owners see how full next week is."
+    },
+    "b": {
+      "company": "Lindgrove",
+      "title": "Full Stack Developer",
+      "regions": [
+        "Europe"
+      ],
+      "salary": null,
+      "body": "We are looking for a talented Full Stack Developer to join our dynamic team. You will develop new features from concept to deployment, write clean and maintainable code, take part in code reviews and work closely with product and design.\n\nTech stack: Angular, Spring Boot, PostgreSQL, Docker\n\nYour skills\n- 3+ years of full stack development\n- Solid understanding of REST APIs\n- Experience with agile methods\n- Fluent English\n\nLindgrove develops tender management software for construction suppliers. Users collect bids, compare prices and sign framework contracts."
+    },
+    "same_job": false,
+    "why": "Lindrove and Lindgrove look alike but build different products on different stacks."
+  },
+  {
+    "id": "d-test-43",
+    "a": {
+      "company": "Tarnwick",
+      "title": "Regional Sales Manager",
+      "regions": [
+        "Sweden"
+      ],
+      "salary": "€90k - €105k",
+      "body": "Tarnwick produces air quality sensors for offices, schools and hospitals. We sell through distributors and directly to large property owners.\n\nThe Regional Sales Manager for the Nordics is responsible for Sweden, Norway, Denmark and Finland. You will manage six distributors, win key accounts in Stockholm and Oslo, and deliver €3.2m in yearly revenue. You should speak Swedish, Norwegian or Danish and live in the region.\n\nEvery region has its own plan, budget and quota. You have at least six years of experience in technical sales, and you have managed distributors before. We offer a base salary with a 40% bonus, a car or rail budget and 28 days of leave."
+    },
+    "b": {
+      "company": "Tarnwick",
+      "title": "Regional Sales Manager",
+      "regions": [
+        "Netherlands"
+      ],
+      "salary": "€90k - €105k",
+      "body": "Tarnwick produces air quality sensors for offices, schools and hospitals. We sell through distributors and directly to large property owners.\n\nThe Regional Sales Manager for Benelux is responsible for Belgium, the Netherlands and Luxembourg. You will manage three distributors, win key accounts in Amsterdam and Brussels, and deliver €2.4m in yearly revenue. You should speak Dutch and good French and live in the region.\n\nEvery region has its own plan, budget and quota. You have at least six years of experience in technical sales, and you have managed distributors before. We offer a base salary with a 40% bonus, a car or rail budget and 28 days of leave."
+    },
+    "same_job": false,
+    "why": "The Nordics and Benelux managers have separate distributors, languages and revenue goals."
+  },
+  {
+    "id": "d-test-44",
+    "a": {
+      "company": "Driftanvil",
+      "title": "Backend Engineer (Python)",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": null,
+      "body": "Driftanvil checks 3D-printed metal parts for tiny cracks before they go into aircraft and hip implants. A scan of one part can be 40 gigabytes, and our backend has to move, slice and analyse it without losing a single layer.\n\nYou will work on the Python services that do this, together with four other engineers and two physicists. Near-term topics are a faster upload path for slow factory networks, better queueing and a clean public API. We use FastAPI, Celery, Redis and a growing amount of Rust.\n\nYou have built backend systems with large files or long-running jobs, you test your work, and you enjoy learning from people in other fields."
+    },
+    "b": {
+      "company": "driftanvil.com",
+      "title": "Backend Engineer (Python)",
+      "regions": [
+        "Worldwide"
+      ],
+      "salary": null,
+      "body": "Driftanvil checks 3D-printed metal parts for tiny cracks before they go into aircraft and hip implants. A scan of one part can be 40 gigabytes, and our backend has to move, slice and analyse it without losing a single layer. You will work on the Python services that do this, together with four other engineers and two physicists. Near-term topics are a faster upload path for slow factory networks, better queueing and a clean public API. We use FastAPI, Celery, Redis and a growing amount of Rust. You have built backend systems with large files or long-running jobs, you test your work, and you enjoy learning from people in other fields."
+    },
+    "same_job": true,
+    "why": "The domain name stands in for the company name in the second copy, which is the same text on one line."
+  },
+  {
+    "id": "d-test-45",
+    "a": {
+      "company": "Jettywise",
+      "title": "Customer Success Manager",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "salary": "$90k - $110k",
+      "body": "Jettywise is the operating system for small ports and marinas. Harbour masters use it for berths, fuel, invoices and the occasional lost boat. We raised our Series B in June and now have 110 employees in North America.\n\nAs a Customer Success Manager you will own the relationship after launch. You will run business reviews with 45 customers, watch product usage, lead renewals and turn happy harbour masters into references. Your goal is net revenue retention above 110%.\n\nAt Jettywise you will find direct feedback, a four-week sabbatical after five years, full medical coverage and a team that takes the work seriously but not itself."
+    },
+    "b": {
+      "company": "Jettywise",
+      "title": "Implementation Manager",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "salary": "$95k - $115k",
+      "body": "Jettywise is the operating system for small ports and marinas. Harbour masters use it for berths, fuel, invoices and the occasional lost boat. We raised our Series B in June and now have 110 employees in North America.\n\nAs an Implementation Manager you will own the project before launch. You will plan data migration, configure berth maps, train harbour staff on site and sign off each go-live with the customer. Your goal is a median launch time below 45 days.\n\nAt Jettywise you will find direct feedback, a four-week sabbatical after five years, full medical coverage and a team that takes the work seriously but not itself."
+    },
+    "same_job": false,
+    "why": "One role runs projects before launch and the other owns renewals after launch."
+  },
+  {
+    "id": "d-test-46",
+    "a": {
+      "company": "Rushmantle",
+      "title": "Backend Engineer",
+      "regions": [
+        "India"
+      ],
+      "salary": "$28k - $38k",
+      "body": "Rushmantle builds the order screens and kitchen displays used in 6,000 quick-service restaurants. At lunchtime we handle 900 orders a second on a backend of Java and Kafka.\n\nThe Orders team has two open seats at different levels. In both you will build services, write tests, share the on-call phone and improve how the system behaves under load.\n\nThis is the mid-level seat. You own single features and agree goals with your team lead every quarter. We have one to three years of experience in mind.\n\nWork from anywhere in India, with a team meet-up in Pune each quarter."
+    },
+    "b": {
+      "company": "Rushmantle",
+      "title": "Senior Backend Engineer",
+      "regions": [
+        "India"
+      ],
+      "salary": "$55k - $70k",
+      "body": "Rushmantle builds the order screens and kitchen displays used in 6,000 quick-service restaurants. At lunchtime we handle 900 orders a second on a backend of Java and Kafka.\n\nThe Orders team has two open seats at different levels. In both you will build services, write tests, share the on-call phone and improve how the system behaves under load.\n\nThis is the senior seat. You own whole services, lead incident reviews and guide two or three less experienced colleagues. We have six to nine years of experience in mind.\n\nWork from anywhere in India, with a team meet-up in Pune each quarter."
+    },
+    "same_job": false,
+    "why": "The Orders team says it has two open seats, and these are the mid-level one and the senior one."
+  },
+  {
+    "id": "d-test-47",
+    "a": {
+      "company": "Kiteferry",
+      "title": "Frontend Developer, Reporting",
+      "regions": [
+        "Argentina",
+        "Brazil"
+      ],
+      "salary": "$55k - $70k",
+      "body": "About the squad\nKiteferry gives charities one place to track donations, grants and volunteers. The Reporting squad turns that data into the yearly reports that funders ask for. It is a small group: one lead, one data specialist and, soon, two new developers.\n\nYour part\n- Build interactive charts and report templates in Svelte\n- Make every report readable on paper as well as on screen\n- Work with charities to test new layouts\n\nAbout you\n- Three years of experience as a developer\n- Good written English\n- Interest in the non-profit world\n\nWe work remotely with four hours of overlap with São Paulo time. Contracts are permanent."
+    },
+    "b": {
+      "company": "Kiteferry",
+      "title": "Backend Developer, Reporting",
+      "regions": [
+        "Argentina",
+        "Brazil"
+      ],
+      "salary": "$55k - $70k",
+      "body": "About the squad\nKiteferry gives charities one place to track donations, grants and volunteers. The Reporting squad turns that data into the yearly reports that funders ask for. It is a small group: one lead, one data specialist and, soon, two new developers.\n\nYour part\n- Build the queries and export jobs behind each report in Django\n- Make sure that every total matches the charity's own books\n- Work with the data specialist to speed up slow reports\n\nAbout you\n- Three years of experience as a developer\n- Good written English\n- Interest in the non-profit world\n\nWe work remotely with four hours of overlap with São Paulo time. Contracts are permanent."
+    },
+    "same_job": false,
+    "why": "The squad says it is adding two developers, and one builds Svelte charts while the other builds Django queries."
+  },
+  {
+    "id": "d-test-48",
+    "a": {
+      "company": "Barleyquill",
+      "title": "Full-Cycle Bookkeeper",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$60k - CA$72k",
+      "body": "Barleyquill does the books for 140 craft breweries, cider makers and distilleries across the country.\n\nYou will manage a portfolio of about fifteen clients. Each month you record transactions, reconcile bank and credit card accounts, file sales tax, prepare a simple report and talk it through with the owner.\n\nYou have three years of bookkeeping experience and know QuickBooks Online inside out."
+    },
+    "b": {
+      "company": "Barleyquill",
+      "title": "Bookkeeper (Full Cycle) - Toronto or Remote Canada",
+      "regions": [
+        "Canada"
+      ],
+      "salary": "CA$60k - CA$72k",
+      "body": "Barleyquill does the books for 140 craft breweries, cider makers and distilleries across the country.\n\nYou will manage a portfolio of about fifteen clients. Each month you record transactions, reconcile bank and credit card accounts, file sales tax, prepare a simple report and talk it through with the owner.\n\nYou have three years of bookkeeping experience and know QuickBooks Online inside out."
+    },
+    "same_job": true,
+    "why": "The second title moves the words around and tags on a location, but the job text is identical."
+  },
+  {
+    "id": "d-test-49",
+    "a": {
+      "company": "Quarrelle",
+      "title": "Kundenberater (m/w/d) im Homeoffice",
+      "regions": [
+        "Germany"
+      ],
+      "salary": null,
+      "body": "Quarrelle versichert Fahrräder, Musikinstrumente und Kameras, also Dinge, die man nur ungern ersetzt. Unsere Kunden erreichen innerhalb von zwei Minuten einen Menschen, und das soll auch so bleiben.\n\nAls Kundenberater (m/w/d) beantwortest du Anrufe und E-Mails zu Verträgen, Schäden und Rechnungen. Du nimmst neue Schadensfälle auf, erklärst Entscheidungen in verständlicher Sprache und arbeitest mit unserer Schadensabteilung zusammen, wenn ein Fall kompliziert ist. Bevor du deinen ersten Anruf annimmst, erhältst du vier Wochen bezahlte Einarbeitung.\n\nDu sprichst Deutsch auf Muttersprachniveau und hast Erfahrung im Kundenservice, im Einzelhandel oder in der Versicherungsbranche. Du brauchst einen ruhigen Arbeitsplatz zu Hause und eine stabile Internetverbindung. Wir bieten Voll- und Teilzeitverträge ab 25 Stunden pro Woche."
+    },
+    "b": {
+      "company": "Quarrelle",
+      "title": "Customer Service Representative",
+      "regions": [
+        "Germany",
+        "Austria"
+      ],
+      "salary": null,
+      "body": "Quarrelle insures bicycles, musical instruments and cameras, the things people would rather not replace. Our customers can reach a human within two minutes, and we intend to keep it that way.\n\nAs a Customer Service Representative you will answer calls and emails about contracts, damage and invoices. You will open new claims, explain decisions in plain language and work with our claims team when a case is complicated. You will receive four weeks of paid training before you take your first call.\n\nYour German is at native level, and you have experience in customer service, retail or insurance. You need a quiet workplace at home and a stable internet connection. We offer full-time and part-time contracts from 25 hours a week."
+    },
+    "same_job": true,
+    "why": "The English text translates the German one, including the training period and the 25-hour minimum."
+  },
+  {
+    "id": "d-test-50",
+    "a": {
+      "company": "Eiderbank",
+      "title": "Compliance Analyst",
+      "regions": [
+        "Ireland"
+      ],
+      "salary": "€50k - €62k",
+      "body": "Eiderbank gives freelancers a business account, a card and a tax estimate that updates with every invoice. We hold an electronic money licence and take it seriously.\n\nThe Compliance Analyst reviews alerts from our monitoring system, completes customer due diligence, drafts reports to the regulator and helps product teams understand which rules apply before they build something. You will handle about 25 cases a day at first and later help us tune the alerts so that there are fewer.\n\nYou have one to three years of experience in anti-money-laundering work at a bank or fintech, and you write clearly. A relevant certificate is welcome. Interviews take place by video."
+    },
+    "b": {
+      "company": "Eiderbank",
+      "title": "Compliance Analyst",
+      "regions": [
+        "Ireland"
+      ],
+      "salary": "€50k - €62k",
+      "body": "This role is still open, and Eiderbank now serves 85,000 people.\n\nEiderbank gives freelancers a business account, a card and a tax estimate that updates with every invoice. We hold an electronic money licence and take it seriously.\n\nThe Compliance Analyst reviews alerts from our monitoring system, completes customer due diligence, drafts reports to the regulator and helps product teams understand which rules apply before they build something. You will handle about 20 cases a day at first and later help us tune the alerts so that there are fewer.\n\nYou have one to three years of experience in anti-money-laundering work at a bank or fintech, and you write clearly. A relevant certificate is welcome, and we can pay for one."
+    },
+    "same_job": true,
+    "why": "The later version has a new first line, a smaller caseload and a new ending for the same analyst role."
+  }
+]
