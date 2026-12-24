@@ -12,6 +12,8 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { FIELDS, whatTheySaid, type Field } from "../src/chat";
 import { sameJob, type Posting } from "../src/dedupe";
+import { CHAT_RUN } from "../src/observed";
+import { chatPrompt } from "../src/prompt";
 import { checkRemote } from "../src/remote";
 
 const split = (process.argv[2] ?? "dev") as "dev" | "test";
@@ -28,6 +30,9 @@ interface PairCase { id: string; a: Posting; b: Posting; same_job: boolean; why:
 const prompts = load<PromptCase>("prompts");
 const remote = load<RemoteCase>("remote");
 const pairs = load<PairCase>("pairs");
+
+// The eight messages I had sent to the live chat, asked the same way.
+const seen: PromptCase[] = CHAT_RUN.map((r, i) => ({ id: `seen-${i + 1}`, prompt: r.message, states: Object.fromEntries(FIELDS.map((f) => [f, r.said.includes(f)])) as Record<Field, boolean> }));
 
 // ---- a small model on the same cases -------------------------------------------------------------
 const CACHE = here("./model-answers.json");
@@ -53,8 +58,7 @@ const ask = (prompt: string) =>
 const parse = (s: string) => JSON.parse(s.slice(s.indexOf("{"), s.lastIndexOf("}") + 1));
 
 const promptFor = {
-  prompts: (c: PromptCase) =>
-    `A job seeker typed this into a chat box:\n\n${c.prompt}\n\nWhich of these did they explicitly state? role (the kind of job they want), level (seniority or career stage, years alone do not count), country (where they are based or can work, a place they rule out does not count), salary (a pay target), experience (anything about past work, studies or years).\nReply as {"role":true|false,"level":true|false,"country":true|false,"salary":true|false,"experience":true|false}`,
+  prompts: (c: PromptCase) => chatPrompt(c.prompt),
   remote: (c: RemoteCase) =>
     `A job board shows this posting as fully remote with the location badge: ${c.badge.join(", ")}.\n\n${c.text}\n\nDoes the text contradict that badge? It does if the job needs regular office days, living near an office, work authorization in a country the badge does not cover, or being based somewhere the badge does not cover.\nReply as {"contradicts":true|false}`,
   pairs: (c: PairCase) =>
@@ -63,7 +67,7 @@ const promptFor = {
 
 async function fillCache() {
   const jobs: Array<[string, string]> = [
-    ...prompts.map((c) => [c.id, promptFor.prompts(c)] as [string, string]),
+    ...[...prompts, ...seen].map((c) => [c.id, promptFor.prompts(c)] as [string, string]),
     ...remote.map((c) => [c.id, promptFor.remote(c)] as [string, string]),
     ...pairs.map((c) => [c.id, promptFor.pairs(c)] as [string, string]),
   ].filter(([id]) => !(id in cache));
@@ -124,7 +128,7 @@ show("rules, chat", rules.chat);
 for (const f of FIELDS) show(`  ${f}`, score(chatRows.filter((r) => r.field === f)));
 
 const has = (id: string) => id in cache;
-if ([...remote, ...pairs, ...prompts].every((c) => has(c.id))) {
+if ([...remote, ...pairs, ...prompts, ...seen].every((c) => has(c.id))) {
   const m = <K extends string>(id: string) => cache[id] as Record<K, boolean>;
   const modelRemote = remoteRows.map((r) => ({ want: r.want, got: m<"contradicts">(r.c.id).contradicts }));
   const modelPairs = pairRows.map((r) => ({ want: r.want, got: m<"same_job">(r.c.id).same_job }));
@@ -134,6 +138,8 @@ if ([...remote, ...pairs, ...prompts].every((c) => has(c.id))) {
     remote: score(remoteRows.map((r, i) => ({ want: r.want, got: r.got || modelRemote[i].got }))),
     chat: score(chatRows.map((r, i) => ({ want: r.want, got: r.got || modelChat[i].got }))),
   };
+  const seenModel = score(seen.flatMap((c) => FIELDS.map((f) => ({ want: c.states[f], got: m<Field>(c.id)[f] }))));
+  show(`${MODEL}, eight live messages`, seenModel);
   show(`${MODEL}, remote`, model.remote);
   show(`${MODEL}, pairs`, model.pairs);
   show(`${MODEL}, chat`, model.chat);
@@ -150,6 +156,7 @@ if ([...remote, ...pairs, ...prompts].every((c) => has(c.id))) {
           rules,
           modelScores: model,
           either: both,
+          seenModel,
           remoteWrong: remoteRows.filter((r) => r.want !== r.got).map((r) => ({ id: r.c.id, badge: r.c.badge, text: r.c.text, contradicts: r.want, quote: r.c.quote })),
           pairsWrong: pairRows.filter((r) => r.want !== r.got).map((r) => ({ id: r.c.id, a: `${r.c.a.company}, ${r.c.a.title}`, b: `${r.c.b.company}, ${r.c.b.title}`, same: r.want, truth: r.c.why, said: r.v.why })),
         },

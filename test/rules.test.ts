@@ -7,6 +7,7 @@ import { CHAT_RUN, FIVE_COPIES, HYBRID } from "../src/observed";
 import { badgeCodes, covered, findPlaces } from "../src/places";
 import { checkRemote } from "../src/remote";
 import { sentences } from "../src/text";
+import { BADGES, PAIRS } from "../web/src/examples";
 
 const kinds = (text: string, ...badge: string[]) => checkRemote(text, badge).map((f) => f.kind);
 
@@ -29,6 +30,11 @@ describe("what I ran into on matcha.fm", () => {
     const asked: Field[] = ["level", "salary"];
     expect(questionsLeft(asked, CHAT_RUN[0].message)).toEqual(["What yearly pay are you targeting?"]);
   });
+});
+
+describe("the example buttons on the page", () => {
+  it.each(PAIRS.map((p) => [p.label, p] as const))("%s", (_, p) => expect(sameJob(p.a, p.b).same).toBe(p.same));
+  it.each(BADGES.map((b) => [b.label, b] as const))("%s", (_, b) => expect(checkRemote(b.text, b.badge.split(", ")).length > 0).toBe(b.holds));
 });
 
 describe("remote check", () => {
@@ -94,6 +100,7 @@ describe("duplicate check", () => {
 
 describe("places", () => {
   it("does not read the word us as a country in a posting", () => expect(findPlaces("Join us in this role")).toEqual([]));
+  it("does not read US$ as a country", () => expect(findPlaces("Pay is US$65k to US$75k")).toEqual([]));
   it("reads US in capitals", () => expect(findPlaces("Open to US residents").map((p) => p.code)).toEqual(["US"]));
   it("knows that Europe covers Portugal and not Brazil", () => {
     const europe = badgeCodes(["Europe"]);

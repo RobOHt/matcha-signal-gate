@@ -1,25 +1,11 @@
 import { useState } from "react";
-import { HYBRID } from "@core/observed";
 import { badgeCodes } from "@core/places";
 import { checkRemote } from "@core/remote";
-
-const EXAMPLES: Array<{ label: string; badge: string; text: string }> = [
-  { label: "The MedMe line", badge: HYBRID.badge.join(", "), text: HYBRID.quote! },
-  {
-    label: "Office nobody has to visit",
-    badge: "Canada",
-    text: "We keep a small office in Toronto and nobody has to be there. Most of the team works from home all year and we meet twice a year for a retreat.",
-  },
-  {
-    label: "Hidden in the last line",
-    badge: "Worldwide",
-    text: "Work from wherever you do your best thinking. We are async by default and care about output, not hours. For payroll reasons we can only hire people who are authorized to work in the United States.",
-  },
-];
+import { BADGES } from "./examples";
 
 export default function Remote() {
-  const [badge, setBadge] = useState(EXAMPLES[0].badge);
-  const [text, setText] = useState(EXAMPLES[0].text);
+  const [badge, setBadge] = useState(BADGES[0].badge);
+  const [text, setText] = useState(BADGES[0].text);
   const labels = badge.split(",").map((b) => b.trim()).filter(Boolean);
   const known = badgeCodes(labels).length > 0;
   const found = checkRemote(text, labels);
@@ -37,11 +23,11 @@ export default function Remote() {
     <section id="remote">
       <h2>Remote with office days</h2>
       <p>
-        Your blog says Matcha catches a posting that says fully remote and buries three office days in the text. The MedMe one
+        Matcha’s blog says it catches a posting that claims fully remote and buries three office days in the text. The MedMe one
         got through, so this checks each sentence against the badge. Paste any posting to try it.
       </p>
       <p className="row examples">
-        {EXAMPLES.map((e) => (
+        {BADGES.map((e) => (
           <button
             type="button"
             key={e.label}

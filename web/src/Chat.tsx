@@ -1,11 +1,14 @@
 import { useState } from "react";
 import { FIELDS, whatTheySaid } from "@core/chat";
 import { CHAT_RUN } from "@core/observed";
+import { chatPrompt } from "@core/prompt";
+import { results } from "./results";
 
 export default function Chat() {
   const [message, setMessage] = useState(CHAT_RUN[0].message);
   const said = whatTheySaid(message);
   const missed = CHAT_RUN.reduce((n, r) => n + r.missed.length, 0);
+  const stated = CHAT_RUN.reduce((n, r) => n + r.said.length, 0);
   const caught = CHAT_RUN.reduce((n, r) => n + r.missed.filter((f) => whatTheySaid(r.message)[f].length > 0).length, 0);
 
   return (
@@ -13,9 +16,13 @@ export default function Chat() {
       <h2>The chat asked twice</h2>
       <p>
         I wrote “New grad AI or full-stack software engineer” in the box on the homepage, and the chat came back with “What level
-        are you targeting?” So I sent seven more messages, and across the eight it missed {missed} things that were
-        already written down. This is a net under the model. It looks for what the person said outright, and drops the question
-        if the answer is there.
+        are you targeting?” So I sent seven more messages. The eight of them state {stated} things, and the chat missed {missed}.
+      </p>
+      <p>
+        I think the fix is mostly the prompt. Claude Haiku 5.5 with the short prompt below found{" "}
+        {results.seenModel.found === results.seenModel.of ? `all ${stated}` : `${results.seenModel.found} of those ${stated}`}, and {results.modelScores.chat.found} of {results.modelScores.chat.of} on sixty other
+        messages. The box here is a simpler net that needs no model. It catches about nine in ten, which makes it a free test for
+        whatever prompt you use.
       </p>
       <label>
         Message
@@ -48,8 +55,12 @@ export default function Chat() {
         </ul>
         <p className="fine">
           I wrote the rules after seeing these eight, so catching them proves little. The scores below use messages the rules had
-          never seen.
+          never seen. Haiku also read the list of tools in the first message as past experience, which I would not count.
         </p>
+      </details>
+      <details>
+        <summary>The prompt</summary>
+        <pre className="wrap">{chatPrompt("{message}")}</pre>
       </details>
     </section>
   );

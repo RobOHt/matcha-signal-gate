@@ -1,0 +1,808 @@
+{
+ "p-test-04": {
+  "role": false,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-08": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-09": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-01": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-05": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-07": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-06": {
+  "role": false,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-03": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-02": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-10": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-11": {
+  "role": false,
+  "level": false,
+  "country": false,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-17": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-14": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-16": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-15": {
+  "role": false,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-18": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-12": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-19": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-20": {
+  "role": false,
+  "level": true,
+  "country": false,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-13": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-23": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-25": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-21": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-22": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-24": {
+  "role": false,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-27": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-28": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-29": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-31": {
+  "role": false,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-26": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-32": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-30": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-34": {
+  "role": true,
+  "level": true,
+  "country": false,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-36": {
+  "role": false,
+  "level": false,
+  "country": false,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-33": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-38": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-39": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-40": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-35": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-41": {
+  "role": false,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-37": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-42": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-45": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-44": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-47": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-43": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-49": {
+  "role": false,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-48": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-50": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "p-test-46": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-51": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-52": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": false,
+  "experience": true
+ },
+ "p-test-55": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-54": {
+  "role": true,
+  "level": false,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-53": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "p-test-57": {
+  "role": true,
+  "level": false,
+  "country": false,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-56": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "r-test-01": {
+  "contradicts": false
+ },
+ "p-test-60": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": false
+ },
+ "p-test-59": {
+  "role": false,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "r-test-02": {
+  "contradicts": true
+ },
+ "r-test-03": {
+  "contradicts": false
+ },
+ "p-test-58": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": true
+ },
+ "r-test-06": {
+  "contradicts": false
+ },
+ "r-test-07": {
+  "contradicts": false
+ },
+ "r-test-09": {
+  "contradicts": true
+ },
+ "r-test-11": {
+  "contradicts": true
+ },
+ "r-test-10": {
+  "contradicts": false
+ },
+ "r-test-08": {
+  "contradicts": true
+ },
+ "r-test-13": {
+  "contradicts": false
+ },
+ "r-test-12": {
+  "contradicts": true
+ },
+ "r-test-04": {
+  "contradicts": true
+ },
+ "r-test-15": {
+  "contradicts": false
+ },
+ "r-test-16": {
+  "contradicts": false
+ },
+ "r-test-17": {
+  "contradicts": true
+ },
+ "r-test-18": {
+  "contradicts": true
+ },
+ "r-test-19": {
+  "contradicts": false
+ },
+ "r-test-20": {
+  "contradicts": true
+ },
+ "r-test-05": {
+  "contradicts": false
+ },
+ "r-test-21": {
+  "contradicts": false
+ },
+ "r-test-23": {
+  "contradicts": true
+ },
+ "r-test-24": {
+  "contradicts": true
+ },
+ "r-test-22": {
+  "contradicts": false
+ },
+ "r-test-27": {
+  "contradicts": false
+ },
+ "r-test-25": {
+  "contradicts": false
+ },
+ "r-test-28": {
+  "contradicts": true
+ },
+ "r-test-14": {
+  "contradicts": true
+ },
+ "r-test-29": {
+  "contradicts": false
+ },
+ "r-test-31": {
+  "contradicts": false
+ },
+ "r-test-30": {
+  "contradicts": true
+ },
+ "r-test-32": {
+  "contradicts": true
+ },
+ "r-test-35": {
+  "contradicts": true
+ },
+ "r-test-26": {
+  "contradicts": true
+ },
+ "r-test-33": {
+  "contradicts": false
+ },
+ "r-test-34": {
+  "contradicts": true
+ },
+ "r-test-36": {
+  "contradicts": false
+ },
+ "r-test-38": {
+  "contradicts": true
+ },
+ "r-test-37": {
+  "contradicts": false
+ },
+ "r-test-39": {
+  "contradicts": true
+ },
+ "r-test-40": {
+  "contradicts": false
+ },
+ "r-test-43": {
+  "contradicts": true
+ },
+ "r-test-42": {
+  "contradicts": false
+ },
+ "r-test-45": {
+  "contradicts": true
+ },
+ "r-test-44": {
+  "contradicts": false
+ },
+ "r-test-46": {
+  "contradicts": false
+ },
+ "r-test-49": {
+  "contradicts": true
+ },
+ "r-test-47": {
+  "contradicts": false
+ },
+ "r-test-41": {
+  "contradicts": true
+ },
+ "r-test-50": {
+  "contradicts": false
+ },
+ "r-test-53": {
+  "contradicts": true
+ },
+ "r-test-48": {
+  "contradicts": false
+ },
+ "r-test-54": {
+  "contradicts": false
+ },
+ "r-test-51": {
+  "contradicts": true
+ },
+ "r-test-55": {
+  "contradicts": true
+ },
+ "r-test-52": {
+  "contradicts": false
+ },
+ "r-test-56": {
+  "contradicts": false
+ },
+ "r-test-58": {
+  "contradicts": false
+ },
+ "r-test-57": {
+  "contradicts": true
+ },
+ "d-test-01": {
+  "same_job": false
+ },
+ "r-test-59": {
+  "contradicts": false
+ },
+ "d-test-02": {
+  "same_job": false
+ },
+ "d-test-03": {
+  "same_job": true
+ },
+ "r-test-60": {
+  "contradicts": false
+ },
+ "d-test-05": {
+  "same_job": true
+ },
+ "d-test-04": {
+  "same_job": false
+ },
+ "d-test-08": {
+  "same_job": false
+ },
+ "d-test-09": {
+  "same_job": false
+ },
+ "d-test-11": {
+  "same_job": false
+ },
+ "d-test-06": {
+  "same_job": true
+ },
+ "d-test-07": {
+  "same_job": true
+ },
+ "d-test-13": {
+  "same_job": true
+ },
+ "d-test-12": {
+  "same_job": true
+ },
+ "d-test-14": {
+  "same_job": false
+ },
+ "d-test-16": {
+  "same_job": false
+ },
+ "d-test-10": {
+  "same_job": true
+ },
+ "d-test-15": {
+  "same_job": false
+ },
+ "d-test-17": {
+  "same_job": true
+ },
+ "d-test-19": {
+  "same_job": false
+ },
+ "d-test-18": {
+  "same_job": false
+ },
+ "d-test-20": {
+  "same_job": true
+ },
+ "d-test-21": {
+  "same_job": true
+ },
+ "d-test-22": {
+  "same_job": false
+ },
+ "d-test-27": {
+  "same_job": false
+ },
+ "d-test-29": {
+  "same_job": true
+ },
+ "d-test-23": {
+  "same_job": true
+ },
+ "d-test-24": {
+  "same_job": true
+ },
+ "d-test-28": {
+  "same_job": false
+ },
+ "d-test-25": {
+  "same_job": false
+ },
+ "d-test-26": {
+  "same_job": true
+ },
+ "d-test-31": {
+  "same_job": true
+ },
+ "d-test-32": {
+  "same_job": false
+ },
+ "d-test-30": {
+  "same_job": true
+ },
+ "d-test-35": {
+  "same_job": false
+ },
+ "d-test-39": {
+  "same_job": false
+ },
+ "d-test-37": {
+  "same_job": true
+ },
+ "d-test-36": {
+  "same_job": false
+ },
+ "d-test-33": {
+  "same_job": false
+ },
+ "d-test-38": {
+  "same_job": true
+ },
+ "d-test-41": {
+  "same_job": true
+ },
+ "d-test-34": {
+  "same_job": true
+ },
+ "d-test-40": {
+  "same_job": true
+ },
+ "d-test-42": {
+  "same_job": false
+ },
+ "d-test-43": {
+  "same_job": false
+ },
+ "d-test-46": {
+  "same_job": false
+ },
+ "d-test-47": {
+  "same_job": false
+ },
+ "d-test-44": {
+  "same_job": true
+ },
+ "d-test-45": {
+  "same_job": false
+ },
+ "d-test-48": {
+  "same_job": true
+ },
+ "d-test-49": {
+  "same_job": true
+ },
+ "d-test-50": {
+  "same_job": true
+ },
+ "seen-5": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "seen-7": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "seen-2": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "seen-8": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "seen-4": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "seen-6": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": true,
+  "experience": true
+ },
+ "seen-3": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": false
+ },
+ "seen-1": {
+  "role": true,
+  "level": true,
+  "country": true,
+  "salary": false,
+  "experience": true
+ }
+}

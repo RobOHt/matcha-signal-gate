@@ -1,1 +1,206 @@
-{"split":"placeholder","model":"","cases":{"remote":0,"pairs":0,"chat":0},"rules":{"remote":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0},"pairs":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0},"chat":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0}},"modelScores":{"remote":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0},"pairs":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0},"chat":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0}},"either":{"remote":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0},"chat":{"found":0,"of":0,"falseAlarms":0,"clean":0,"precision":0,"recall":0,"accuracy":0}},"remoteWrong":[],"pairsWrong":[]}
+{
+ "split": "test",
+ "model": "claude-haiku-5-5",
+ "cases": {
+  "remote": 60,
+  "pairs": 50,
+  "chat": 60
+ },
+ "rules": {
+  "remote": {
+   "found": 21,
+   "of": 30,
+   "falseAlarms": 1,
+   "clean": 30,
+   "precision": 95.5,
+   "recall": 70,
+   "accuracy": 83.3
+  },
+  "pairs": {
+   "found": 24,
+   "of": 25,
+   "falseAlarms": 1,
+   "clean": 25,
+   "precision": 96,
+   "recall": 96,
+   "accuracy": 96
+  },
+  "chat": {
+   "found": 160,
+   "of": 175,
+   "falseAlarms": 6,
+   "clean": 125,
+   "precision": 96.4,
+   "recall": 91.4,
+   "accuracy": 93
+  }
+ },
+ "modelScores": {
+  "remote": {
+   "found": 28,
+   "of": 30,
+   "falseAlarms": 0,
+   "clean": 30,
+   "precision": 100,
+   "recall": 93.3,
+   "accuracy": 96.7
+  },
+  "pairs": {
+   "found": 25,
+   "of": 25,
+   "falseAlarms": 0,
+   "clean": 25,
+   "precision": 100,
+   "recall": 100,
+   "accuracy": 100
+  },
+  "chat": {
+   "found": 174,
+   "of": 175,
+   "falseAlarms": 0,
+   "clean": 125,
+   "precision": 100,
+   "recall": 99.4,
+   "accuracy": 99.7
+  }
+ },
+ "either": {
+  "remote": {
+   "found": 30,
+   "of": 30,
+   "falseAlarms": 1,
+   "clean": 30,
+   "precision": 96.8,
+   "recall": 100,
+   "accuracy": 98.3
+  },
+  "chat": {
+   "found": 175,
+   "of": 175,
+   "falseAlarms": 6,
+   "clean": 125,
+   "precision": 96.7,
+   "recall": 100,
+   "accuracy": 98
+  }
+ },
+ "seenModel": {
+  "found": 36,
+  "of": 36,
+  "falseAlarms": 1,
+  "clean": 4,
+  "precision": 97.3,
+  "recall": 100,
+  "accuracy": 97.5
+ },
+ "remoteWrong": [
+  {
+   "id": "r-test-02",
+   "badge": [
+    "Canada"
+   ],
+   "text": "You will open the Halifax studio each morning, greet couriers and visitors, and keep the kitchen stocked. The rest of the day goes to travel bookings and expense reports. We want someone calm who likes a tidy calendar.",
+   "contradicts": true,
+   "quote": "You will open the Halifax studio each morning, greet couriers and visitors, and keep the kitchen stocked."
+  },
+  {
+   "id": "r-test-04",
+   "badge": [
+    "USA"
+   ],
+   "text": "Applicants need to live in one of our hub cities, which are Denver, Raleigh and Minneapolis, or be ready to move to one before the start date. Where you open your laptop on a given day is up to you. You will build integrations with school payroll systems.",
+   "contradicts": true,
+   "quote": "Applicants need to live in one of our hub cities, which are Denver, Raleigh and Minneapolis, or be ready to move to one before the start date."
+  },
+  {
+   "id": "r-test-09",
+   "badge": [
+    "Canada"
+   ],
+   "text": "You can do this job from any of the lower 48 states, but not from outside the country. The work is medical billing for small rural clinics in Kansas and Nebraska. Certified coders get an extra two dollars an hour.",
+   "contradicts": true,
+   "quote": "You can do this job from any of the lower 48 states, but not from outside the country."
+  },
+  {
+   "id": "r-test-12",
+   "badge": [
+    "United States"
+   ],
+   "text": "Everyone here badges in at least ten times a month, and this seat is no exception. You will answer claims questions by phone and chat for Tamberlock, which insures food trucks.",
+   "contradicts": true,
+   "quote": "Everyone here badges in at least ten times a month, and this seat is no exception."
+  },
+  {
+   "id": "r-test-26",
+   "badge": [
+    "Canada"
+   ],
+   "text": "Brackenly hires remote staff in Greater Vancouver only, so that nobody is more than a SkyTrain ride from head office. You will be the first dedicated recruiter, with about 20 openings to fill this year.",
+   "contradicts": true,
+   "quote": "Brackenly hires remote staff in Greater Vancouver only, so that nobody is more than a SkyTrain ride from head office."
+  },
+  {
+   "id": "r-test-32",
+   "badge": [
+    "France"
+   ],
+   "text": "You will manage partnerships with regional museums and their ticket desks. Remote work is possible for up to two days a week once your trial period is over. The contract is a CDI and fluent French is required.",
+   "contradicts": true,
+   "quote": "Remote work is possible for up to two days a week once your trial period is over."
+  },
+  {
+   "id": "r-test-49",
+   "badge": [
+    "South Africa"
+   ],
+   "text": "The role is copywriting for wine importers. If you cannot drive to our Stellenbosch office in under 90 minutes, this one is not for you. There is no rota and no minimum attendance, we simply want people within reach. You do not need to like wine.",
+   "contradicts": true,
+   "quote": "If you cannot drive to our Stellenbosch office in under 90 minutes, this one is not for you."
+  },
+  {
+   "id": "r-test-50",
+   "badge": [
+    "Germany"
+   ],
+   "text": "Our search is a hybrid of keyword matching and embeddings, and it needs someone who enjoys measuring things. You will label results, tune weights and argue with the data. Everyone on the team works from home, spread across Germany.",
+   "contradicts": false,
+   "quote": null
+  },
+  {
+   "id": "r-test-53",
+   "badge": [
+    "Singapore"
+   ],
+   "text": "We believe good interfaces come from people sitting side by side. Expect to share a room with the other designers most of the week, and to stay home when you need quiet. You will own the checkout and the design system behind it.",
+   "contradicts": true,
+   "quote": "Expect to share a room with the other designers most of the week"
+  },
+  {
+   "id": "r-test-57",
+   "badge": [
+    "United Kingdom"
+   ],
+   "text": "This is a desk-based job in our Norwich building, with some home working by agreement. You will check invoices, chase late payers and help with the yearly audit. Hours are 37.5 a week.",
+   "contradicts": true,
+   "quote": "This is a desk-based job in our Norwich building, with some home working by agreement."
+  }
+ ],
+ "pairsWrong": [
+  {
+   "id": "d-test-31",
+   "a": "Vesperlyn, Data Scientist",
+   "b": "Vesperlyn, Científico/a de datos",
+   "same": true,
+   "truth": "The Spanish text is a full translation of the English posting for the same price-forecasting job.",
+   "said": "written in English and Spanish, and the details do not line up"
+  },
+  {
+   "id": "d-test-47",
+   "a": "Kiteferry, Frontend Developer, Reporting",
+   "b": "Kiteferry, Backend Developer, Reporting",
+   "same": false,
+   "truth": "The squad says it is adding two developers, and one builds Svelte charts while the other builds Django queries.",
+   "said": "close title, and 56% of the text is identical"
+  }
+ ]
+}

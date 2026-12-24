@@ -143,10 +143,10 @@ const REGION_NAMES: Record<string, string[]> = {
   CEE: ["cee", "eastern europe", "central europe", "the balkans", "balkans"],
 };
 
-// Short codes are only trusted in capitals, because "us", "in" and "it" are also words.
+// Short codes are only trusted in capitals, because "us", "in" and "it" are also words. "US$" is money.
 const CAPITAL_CODES: Array<[RegExp, string]> = [
-  [/\bUS\b/g, "US"], [/\bNYC\b/g, "US"], [/\bSF\b/g, "US"], [/\bLA\b/g, "US"], [/\bDC\b/g, "US"],
-  [/\bUK\b/g, "GB"], [/\bUAE\b/g, "AE"], [/\bGTA\b/g, "CA"], [/\bBC\b/g, "CA"], [/\bNZ\b/g, "NZ"], [/\bEU\b/g, "EU"], [/\bEEA\b/g, "EU"],
+  [/\bUS\b(?!\$)/g, "US"], [/\bNYC\b/g, "US"], [/\bSF\b/g, "US"], [/\bLA\b/g, "US"], [/\bDC\b/g, "US"],
+  [/\bUK\b/g, "GB"], [/\bUAE\b/g, "AE"], [/\bGTA\b/g, "CA"], [/\bBC\b/g, "CA"], [/\bNZ\b(?!\$)/g, "NZ"], [/\bEU\b/g, "EU"], [/\bEEA\b/g, "EU"],
 ];
 // Lowercase chat messages still say these unambiguously.
 const LOOSE_CODES: Array<[RegExp, string]> = [

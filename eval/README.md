@@ -3,7 +3,7 @@
 The cases in `blind/` were written by a separate AI agent that was told not to open the rules. Every company in them is made up.
 
 - `*.dev.json` is what I looked at while improving the rules.
-- `*.test.json` is what the page reports. I scored the finished rules on it once and did not change them afterwards.
+- `*.test.json` is what the page reports. The rules were committed before I scored them on it, and I did not tune them afterwards. One bug fix came later, when an example on the page showed that `US$` was being read as a country. It changed no score.
 
 | File | What one case is |
 | --- | --- |

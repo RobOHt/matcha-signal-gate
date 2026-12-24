@@ -44,14 +44,15 @@ export const HYBRID: Seen = {
     "This is a hybrid position, based at our office located at the intersection of Adelaide and Spadina in Toronto, with in-person work required 2-3 days per week, aligned to operational needs.",
 };
 
-/** Eight messages sent to the homepage chat on December 21, and what it asked for again. */
-export const CHAT_RUN: Array<{ message: string; missed: Field[]; note?: string }> = [
-  { message: "New grad AI or full-stack software engineer at an early-stage startup using TypeScript, React, Python, or LangGraph. Remote from Canada (no US-only roles).", missed: ["level"], note: "my own search, same answer on December 23" },
-  { message: "Junior fullstack developer, remote in Canada, C$110k, 1 year shipping React and Node apps.", missed: [] },
-  { message: "0 to 1 founding fullstack engineer looking for a funded startup with less than 10 people. Remote authorized to work in the EU or Canada.", missed: ["country"], note: "the example in the box itself" },
-  { message: "Entry-level backend engineer in Toronto, targeting 95k CAD, built FastAPI and Postgres services at two co-ops.", missed: [] },
-  { message: "Staff ML engineer, fully remote US, $220k+, 8 years production PyTorch and distributed training.", missed: ["experience"] },
-  { message: "Intern or new grad software engineer, remote worldwide, $80k+, Waterloo CS student.", missed: ["level", "country", "experience"] },
-  { message: "Mid-level product engineer, TypeScript + React, remote UK, £85k, 3 years at fintech startups.", missed: [] },
-  { message: "IC4 frontend engineer, remote in Spain, €75k-90k, 4 years Next.js design systems.", missed: ["experience"] },
+const ALL: Field[] = ["role", "level", "country", "salary", "experience"];
+/** Eight messages sent to the homepage chat on December 21, what each one states, and what the chat missed. */
+export const CHAT_RUN: Array<{ message: string; said: Field[]; missed: Field[]; note?: string }> = [
+  { message: "New grad AI or full-stack software engineer at an early-stage startup using TypeScript, React, Python, or LangGraph. Remote from Canada (no US-only roles).", said: ["role", "level", "country"], missed: ["level"], note: "my own search, same answer on December 23" },
+  { message: "Junior fullstack developer, remote in Canada, C$110k, 1 year shipping React and Node apps.", said: ALL, missed: [] },
+  { message: "0 to 1 founding fullstack engineer looking for a funded startup with less than 10 people. Remote authorized to work in the EU or Canada.", said: ["role", "level", "country"], missed: ["country"], note: "the example in the box itself" },
+  { message: "Entry-level backend engineer in Toronto, targeting 95k CAD, built FastAPI and Postgres services at two co-ops.", said: ALL, missed: [] },
+  { message: "Staff ML engineer, fully remote US, $220k+, 8 years production PyTorch and distributed training.", said: ALL, missed: ["experience"] },
+  { message: "Intern or new grad software engineer, remote worldwide, $80k+, Waterloo CS student.", said: ALL, missed: ["level", "country", "experience"] },
+  { message: "Mid-level product engineer, TypeScript + React, remote UK, £85k, 3 years at fintech startups.", said: ALL, missed: [] },
+  { message: "IC4 frontend engineer, remote in Spain, €75k-90k, 4 years Next.js design systems.", said: ALL, missed: ["experience"] },
 ];

@@ -1,26 +1,6 @@
 import { useState } from "react";
-import { sameJob, type Posting } from "@core/dedupe";
-
-const SHARED =
-  "You will own the onboarding of new clinics from the signed contract to the first live week. You will run kickoff calls, import their patient lists, train front desk staff and hand over to support. We are 24 people across nine time zones and we write things down.";
-
-const PAIRS: Array<{ label: string; a: Posting; b: Posting }> = [
-  {
-    label: "A repost with a new title",
-    a: { company: "Harbourlight Inc.", title: "Sr. Onboarding Manager (Remote, Canada)", body: `${SHARED} Pay is C$85k to C$100k.` },
-    b: { company: "Harbourlight", title: "Senior Onboarding Manager", body: `Harbourlight is growing again. ${SHARED} Pay is US$65k to US$75k.` },
-  },
-  {
-    label: "The same company, another team",
-    a: { company: "Harbourlight", title: "Software Engineer", body: "Build the scheduling product that front desks use all day. You will work in TypeScript and React with two designers, and ship to clinics every week." },
-    b: { company: "Harbourlight", title: "Software Engineer", body: "Run the claims pipeline that talks to forty insurers. You will work in Go and PostgreSQL, own the retry logic, and be on call one week in six." },
-  },
-  {
-    label: "Translated into French",
-    a: { company: "Harbourlight", title: "Customer Success Manager", body: "You will look after 60 clinics in Quebec, work in HubSpot and Zendesk, and keep renewals above 95%. Reports to Marianne Côté." },
-    b: { company: "Harbourlight", title: "Responsable de la réussite client", body: "Vous accompagnerez 60 cliniques au Québec, avec HubSpot et Zendesk, et vous maintiendrez les renouvellements au-dessus de 95 %. Vous relevez de Marianne Côté." },
-  },
-];
+import { sameJob } from "@core/dedupe";
+import { PAIRS } from "./examples";
 
 export default function Compare() {
   const [pair, setPair] = useState(PAIRS[0]);

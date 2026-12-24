@@ -1,23 +1,6 @@
-import data from "../../eval/results.json";
+import { results, type Score } from "./results";
 
 const BLIND = "https://github.com/RobOHt/matcha-signal-gate/tree/main/eval/blind";
-
-interface Score {
-  found: number;
-  of: number;
-  falseAlarms: number;
-  clean: number;
-}
-
-interface Results {
-  cases: { remote: number; pairs: number; chat: number };
-  rules: { remote: Score; pairs: Score; chat: Score };
-  modelScores: { remote: Score; pairs: Score; chat: Score };
-  either: { remote: Score; chat: Score };
-  remoteWrong: Array<{ id: string; badge: string[]; text: string; contradicts: boolean }>;
-  pairsWrong: Array<{ id: string; a: string; b: string; same: boolean; truth: string }>;
-}
-const results = data as unknown as Results;
 
 const Cells = ({ s }: { s?: Score }) =>
   s ? (
@@ -46,8 +29,8 @@ export default function Scores() {
       <h2>How often the rules are right</h2>
       <p>
         I did not want to grade my own rules on my own examples. A separate AI agent that never saw them wrote these cases, with
-        made up companies, and I ran the final rules on them once. The small model is Claude Haiku 5.5, asked the same questions
-        one case at a time.
+        made up companies, and I scored the finished rules on them and did not tune them afterwards. The small model is Claude
+        Haiku 5.5 with a plain prompt, one case at a time.
       </p>
       <div className="scroll">
         <table className="scores">
@@ -82,6 +65,11 @@ export default function Scores() {
           </tbody>
         </table>
       </div>
+      <p>
+        The small model is better on every row. The rules are free and instant, so I would let them merge the obvious copies and
+        ask the model about the rest. On badges each one caught things the other missed, and together they found{" "}
+        {either.remote.found === either.remote.of ? "all" : either.remote.found} {either.remote.of}.
+      </p>
       <details>
         <summary>
           What the rules got wrong on postings and pairs ({remoteWrong.length + pairsWrong.length} cases)

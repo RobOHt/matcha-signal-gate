@@ -95,6 +95,8 @@ const TIME_ZONE = /\b(?:time\s?zones?|overlap|cet|cest|gmt|utc|est|edt|pst|pdt|e
 const ABOUT_COMPANY =
   /\b(?:our\s+(?:hq|headquarters|parent|company|legal|bank|users?|offices?)|head\s+office|headquartered|we(?:'re|\s+are)\s+(?:a|an|the)|founded|incorporated|backed|we\s+started|(?:is|are)\s+an?\s+[\w\s-]*company|pays?\s+its\s+taxes|spread\s+across|split\s+between)\b/i;
 
+const TAKES_THE = /^(?:united\s|netherlands|philippines|czech republic|dominican republic|us$|uk$|uae$|eu$|nordics|baltics)/i;
+
 function officeDays(s: string): boolean {
   if (!OFFICE_DAYS.some((re) => re.test(s)) || NOT_REQUIRED.test(s) || PRODUCT.test(s)) return false;
   if (RARE.test(s) && !/\b(?:week|weekly|month|monthly)\b/i.test(s)) return false;
@@ -141,7 +143,7 @@ export function checkRemote(text: string, badgeLabels: string[]): Finding[] {
     if (!places.length) continue;
     const outside = places.filter((p) => !covered(p.code, badge));
     const noneInside = outside.length === places.length;
-    const names = [...new Set((outside.length ? outside : places).map((p) => p.text))].join(", ");
+    const names = [...new Set((outside.length ? outside : places).map((p) => (TAKES_THE.test(p.text) ? `the ${p.text}` : p.text)))].join(", ");
     const tooNarrow = narrower(places, badge) && ONLY.test(s.text);
 
     if (auth && (ONLY.test(s.text) || PERSON_OR_ROLE.test(s.text)) && (noneInside || tooNarrow)) {
